@@ -4263,6 +4263,20 @@
       }
     }
   },
+  "science-fiction": {
+    "label": "Science fiction",
+    "color": "#7b4fd8",
+    "description": "Fiction about imagined science, technology and futures, from early voyages to the Moon to the classic works of the 20th century, and how each era's anxieties shaped it.",
+    "categories": [
+      "Culture"
+    ],
+    "translations": {
+      "es": {
+        "label": "Ciencia ficción",
+        "description": "Ficción sobre ciencia, tecnología y futuros imaginados, desde los primeros viajes a la Luna hasta las obras clásicas del siglo XX, y cómo las inquietudes de cada época la moldearon."
+      }
+    }
+  },
   "sea-peoples": {
     "label": "Sea Peoples",
     "color": "#28dc50",
