@@ -99,6 +99,21 @@
       }
     }
   },
+  "animation": {
+    "label": "Animation",
+    "color": "#29b6a8",
+    "description": "Animated pictures and cartoons, from optical toys and animated film to television, streaming and computer animation, with attention to how they were made, regulated and watched.",
+    "categories": [
+      "Culture",
+      "Material culture"
+    ],
+    "translations": {
+      "es": {
+        "label": "Animación",
+        "description": "Las imágenes animadas y los dibujos animados, desde los juguetes ópticos y el cine de animación hasta la televisión, el streaming y la animación por ordenador, con atención a cómo se hicieron, se regularon y se vieron."
+      }
+    }
+  },
   "anti-apartheid-movement": {
     "label": "Anti-apartheid movement",
     "color": "#2a9d8f",
