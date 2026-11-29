@@ -426,6 +426,20 @@
       "extract": "Ann Arbor es una ciudad estadounidense localizada en el estado de Míchigan y en el condado de Washtenaw. Es la séptima ciudad más grande del estado con una población de 123,851 habitantes según datos del censo del año 2020, según el cual 38.892 (32%) eran estudiantes universitarios o de colleges. Se encuentra 72 kilómetros al oeste de Detroit y 56 kilómetros al norte de Ohio."
     }
   },
+  "annonay": {
+    "title": "Annonay",
+    "url": "https://en.wikipedia.org/wiki/Annonay",
+    "extract": "Annonay is a commune and largest town in the north of the Ardèche department in the Auvergne-Rhône-Alpes region of southeastern France. It is the most populous commune in the Ardèche department although it is not the capital which is the smaller town of Privas. Other communes in the Ardèche department are Aubenas, Guilherand-Granges, and Tournon-sur-Rhône.",
+    "description": "Commune in Auvergne-Rhône-Alpes, France",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Annonay%2C_vue_g%C3%A9n%C3%A9rale.JPG/330px-Annonay%2C_vue_g%C3%A9n%C3%A9rale.JPG",
+    "lat": 45.2408,
+    "lon": 4.6714,
+    "es": {
+      "title": "Annonay",
+      "url": "https://es.wikipedia.org/wiki/Annonay",
+      "extract": " Annonay  es una población y comuna francesa, ubicada en la región de Auvernia-Ródano-Alpes, departamento de Ardèche, en el distrito de Tournon-sur-Rhône y cantones de Annonay-Nord y Annonay-Sud. Es la ciudad más poblada de Ardèche."
+    }
+  },
   "antikythera": {
     "title": "Antikythera",
     "url": "https://en.wikipedia.org/wiki/Antikythera",
@@ -1857,6 +1871,15 @@
       "extract": "Brno es una ciudad de la República Checa y la capital de la Región de Moravia Meridional. Con 404 296 habitantes al final de 2025, es la segunda ciudad más poblada del país, después de Praga. El municipio constituye por sí solo el Distrito de Brno-město y es el núcleo de un área metropolitana funcional de 184 municipios, unos 735 000 habitantes y 1978 km²."
     }
   },
+  "brompton-by-sawdon": {
+    "title": "Brompton by Sawdon",
+    "url": "https://en.wikipedia.org/wiki/Brompton_by_Sawdon",
+    "extract": "Brompton-by-Sawdon is a village in the Brompton civil parish of North Yorkshire district and county, England. The civil parish includes the village and the village of Sawdon.",
+    "description": "Civil parish in North Yorkshire, England",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/All_Saints_Brompton_2_%28Nigel_Coates%29.jpg/330px-All_Saints_Brompton_2_%28Nigel_Coates%29.jpg",
+    "lat": 54.226,
+    "lon": -0.551
+  },
   "bromsebro": {
     "title": "Brömsebro",
     "url": "https://en.wikipedia.org/wiki/Br%C3%B6msebro",
@@ -2088,6 +2111,20 @@
       "title": "Cajamarca",
       "url": "https://es.wikipedia.org/wiki/Cajamarca",
       "extract": "Cajamarca, conocida durante el virreinato como San Antonio de Caxamarca, es una ciudad peruana capital del distrito, de la provincia y del departamento homónimos localizada en el margen oriental de la cadena occidental de la cordillera de los Andes, en el valle interandino que forman los ríos Mashcón y Chonta a 2750 m s. n. m. El valle donde se encuentra enclavada la ciudad es uno de los más grandes de la sierra del Perú."
+    }
+  },
+  "calais": {
+    "title": "Calais",
+    "url": "https://en.wikipedia.org/wiki/Calais",
+    "extract": "Calais is a French major port city in the Pas-de-Calais department, of which it is a subprefecture. Calais is the largest city in Pas-de-Calais. The population of the city proper is 67,585; that of the urban area is 144,488 (2022). Calais overlooks the Strait of Dover, the narrowest point in the English Channel, which is only 34 km (21 mi) wide here, and is the closest French town to England. The White Cliffs of Dover can easily be seen from Calais on a clear day. Calais is a major port for ferries between France and England. The Channel Tunnel has connected Calais and Folkestone since 1994.",
+    "description": "Subprefecture and commune in Hauts-de-France, France",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Jielbeaumadier_Calais_2008_35.jpeg/330px-Jielbeaumadier_Calais_2008_35.jpeg",
+    "lat": 50.94805556,
+    "lon": 1.85638889,
+    "es": {
+      "title": "Calais",
+      "url": "https://es.wikipedia.org/wiki/Calais",
+      "extract": "Calais, conocida tradicionalmente en español como Calés[cita requerida], es una ciudad y comuna francesa situada en el departamento del Paso de Calais, de la región de Alta Francia."
     }
   },
   "calicut": {
@@ -2727,6 +2764,20 @@
       "title": "Cleveland",
       "url": "https://es.wikipedia.org/wiki/Cleveland",
       "extract": "Cleveland, oficialmente City of Cleveland, es una ciudad del estado estadounidense de Ohio y es la sede del condado de Cuyahoga. Se halla en la parte noreste del estado, en la ribera sur del lago Erie, al otro lado de la frontera lacustre de Estados Unidos con Canadá y a unos 97 km al oeste de Pensilvania. Cleveland es además la mayor ciudad del lago Erie, una de las principales ciudades de la región de los Grandes Lagos, y la 54.ª ciudad más grande de Estados Unidos, con una población de 372 624 habitantes en 2020. La ciudad ancla tanto el área estadística metropolitana (MSA) del Gran Cleveland como el área estadística combinada (CSA) más grande de Cleveland-Akron-Canton. La CSA es la más poblada de Ohio y la 17 más grande del país, con una población de 3,63 millones en 2020, mientras que la MSA ocupa el puesto 34 con 2,09 millones."
+    }
+  },
+  "clifden": {
+    "title": "Clifden",
+    "url": "https://en.wikipedia.org/wiki/Clifden",
+    "extract": "Clifden is a coastal town in County Galway, Ireland, in the region of Connemara, located on the Owenglin River where it flows into Clifden Bay. As the largest town in the region, it is often referred to as \"the Capital of Connemara\". Frequented by tourists, Clifden is linked to Galway city by the N59.",
+    "description": "Town in County Galway, Ireland",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/ClifdenOverview.JPG/330px-ClifdenOverview.JPG",
+    "lat": 53.489,
+    "lon": -10.021,
+    "es": {
+      "title": "Clifden",
+      "url": "https://es.wikipedia.org/wiki/Clifden",
+      "extract": "Clifden es una ciudad de Connemara en el Condado de Galway, en la provincia de Connacht, en el oeste de la República de Irlanda."
     }
   },
   "cnidus": {
@@ -3538,6 +3589,20 @@
       "extract": "Douai es una ciudad y comuna francesa situada en el departamento de Norte en la región de Alta Francia, capital de la comarca del douaisis."
     }
   },
+  "dover": {
+    "title": "Dover",
+    "url": "https://en.wikipedia.org/wiki/Dover",
+    "extract": "Dover is a town, major ferry port and civil parish in Kent, England. It faces France across the Strait of Dover, the narrowest part of the English Channel at 33 kilometres (21 mi) from Cap Gris-Nez in France. It lies southeast of Canterbury and east of Maidstone. The town is the administrative centre of the Dover District and home of the Port of Dover. In 2024 it had an estimated population of 44,209.",
+    "description": "Town and port in Kent, England",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Dover_from_the_top_of_Dover_Castle_-_geograph.org.uk_-_4061940.jpg/330px-Dover_from_the_top_of_Dover_Castle_-_geograph.org.uk_-_4061940.jpg",
+    "lat": 51.1295,
+    "lon": 1.3089,
+    "es": {
+      "title": "Dover (Kent)",
+      "url": "https://es.wikipedia.org/wiki/Dover_(Kent)",
+      "extract": "Dover, en el condado de Kent, es el mayor puerto del canal de la Mancha en Inglaterra. Según el censo de 1999, el pueblo de Dover tiene 28.156 habitantes, aunque si tenemos en cuenta todo el espacio urbano, la población es de 39.078. El pueblo es el centro administrativo del distrito de Dover."
+    }
+  },
   "down-house": {
     "title": "Down House",
     "url": "https://en.wikipedia.org/wiki/Down_House",
@@ -3662,6 +3727,20 @@
       "title": "Edimburgo",
       "url": "https://es.wikipedia.org/wiki/Edimburgo",
       "extract": "Edimburgo es la capital y un condado de Escocia. Es la segunda ciudad más grande de Escocia tras Glasgow."
+    }
+  },
+  "edwards-air-force-base": {
+    "title": "Edwards Air Force Base",
+    "url": "https://en.wikipedia.org/wiki/Edwards_Air_Force_Base",
+    "extract": "Edwards Air Force Base is a United States Air Force installation in California. Most of the base sits in Kern County, but its eastern end is in San Bernardino County and a southern arm is in Los Angeles County. The hub of the base is Edwards, California. Established in the 1930s as Muroc Field, the facility was renamed Muroc Army Airfield and then Muroc Air Force Base before its final renaming in 1950 for World War II USAAF veteran and test pilot Capt. Glen Edwards.",
+    "description": "US Air Force base in California",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/F-35_at_Edwards.jpg/330px-F-35_at_Edwards.jpg",
+    "lat": 34.90555556,
+    "lon": -117.88361111,
+    "es": {
+      "title": "Base de Edwards de la Fuerza Aérea de Estados Unidos",
+      "url": "https://es.wikipedia.org/wiki/Base_de_Edwards_de_la_Fuerza_A%C3%A9rea_de_Estados_Unidos",
+      "extract": "La Base de Edwards de la Fuerza Aérea es una instalación de la Fuerza Aérea de los Estados Unidos situada en California. Fundada en 1930 como Muroc Field, fue rebautizada como Muroc Army Airfield y luego como Muroc Air Force Base, antes de su cambio de nombre definitivo en 1950 como Base de Edwards, en honor al Capitán Glen Edwards, veterano de las Fuerzas Aéreas del Ejército durante la Segunda Guerra Mundial y piloto de pruebas."
     }
   },
   "egypt": {
@@ -4083,6 +4162,20 @@
       "title": "Friburgo (Suiza)",
       "url": "https://es.wikipedia.org/wiki/Friburgo_(Suiza)",
       "extract": "Friburgo es una pequeña ciudad de la Suiza occidental, capital del cantón de Friburgo y del distrito de Sarine. Friburgo es una de las tres ciudades bilingües de Suiza, unas 21.000 personas hablan francés, mientras que unas 8.300 hablan alemán. Se ubica en la región llamada Üechtland."
+    }
+  },
+  "friedrichshafen": {
+    "title": "Friedrichshafen",
+    "url": "https://en.wikipedia.org/wiki/Friedrichshafen",
+    "extract": "Friedrichshafen is a city on the northern shoreline of Lake Constance in Southern Germany, near the borders of both Switzerland and Austria. It is the district capital (Kreisstadt) of the Bodensee district in the federal state of Baden-Württemberg. Friedrichshafen has a population of about 63,000.",
+    "description": "Town in Baden-Württemberg, Germany",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Friedrichshafen_in_FN.svg/330px-Friedrichshafen_in_FN.svg.png",
+    "lat": 47.65,
+    "lon": 9.48333333,
+    "es": {
+      "title": "Friedrichshafen",
+      "url": "https://es.wikipedia.org/wiki/Friedrichshafen",
+      "extract": "Friedrichshafen es una ciudad situada en el estado de Baden-Wurtemberg, al sur de Alemania. Tiene una población estimada, a fines de septiembre de 2021, de 61 640 habitantes."
     }
   },
   "fukushima-daiichi": {
@@ -4820,6 +4913,20 @@
       "extract": "Hanói es la capital de Vietnam, así como la segunda ciudad más grande del país tras la Ciudad Ho Chi Minh. Se encuentra en la zona norte del país, en la margen derecha del río Rojo a una distancia de aproximadamente 1760 km al norte de Ciudad Ho Chi Minh y a unos 120 km al oeste de Hải Phòng, principal puerto de Vietnam. En 2009 tenía una población estimada en 2,6 millones de habitantes en los distritos urbanos que ascendían a unos 6,5 millones en el área metropolitana."
     }
   },
+  "harbour-grace": {
+    "title": "Harbour Grace",
+    "url": "https://en.wikipedia.org/wiki/Harbour_Grace",
+    "extract": "Harbour Grace is a town in Conception Bay on the Avalon Peninsula in the province of Newfoundland and Labrador, Canada. With roots dating back to the 16th century, it is one of the oldest towns in North America.",
+    "description": "Town in Newfoundland and Labrador, Canada",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Harbour_grace1_550.jpg/330px-Harbour_grace1_550.jpg",
+    "lat": 47.69166667,
+    "lon": -53.21666667,
+    "es": {
+      "title": "Harbour Grace",
+      "url": "https://es.wikipedia.org/wiki/Harbour_Grace",
+      "extract": "Harbour Grace es un pueblo canadiense situado en la provincia de Terranova y Labrador."
+    }
+  },
   "harpers-ferry-west-virginia": {
     "title": "Harpers Ferry, West Virginia",
     "url": "https://en.wikipedia.org/wiki/Harpers_Ferry%2C_West_Virginia",
@@ -5417,6 +5524,20 @@
       "extract": "Jerusalén es una ciudad de Oriente Próximo, situada en los montes de Judea, entre el mar Mediterráneo y la ribera norte del mar Muerto. El gobierno israelí, tras la toma de la parte occidental en 1949 y de la oriental en 1967, la ha erigido como capital del Estado de Israel, mientras que el gobierno palestino reivindica su parte oriental como capital del Estado de Palestina. Los asentamientos más antiguos en Jerusalén datan del V milenio a. C. y es una de las ciudades más antiguas del mundo. Jerusalén tiene un profundo significado religioso para el judaísmo, el cristianismo y el islam. La ciudad vieja de Jerusalén fue declarada Patrimonio de la Humanidad por la Unesco en 1981."
     }
   },
+  "johannesburg": {
+    "title": "Johannesburg",
+    "url": "https://en.wikipedia.org/wiki/Johannesburg",
+    "extract": "Johannesburg, colloquially known as Jozi, Joburg, or \"the City of Gold\", is the capital city of the province of Gauteng and the largest city in South Africa. In 2022, the City of Johannesburg Metropolitan Municipality had a population of 4,803,262, and had a wider metropolitan area of 15,099,422, making it one of the 100 largest urban areas in the world. Despite not being the country’s official judicial capital (Bloemfontein), it is the seat of the country's highest court, the Constitutional Court. Situated on the mineral-rich Witwatersrand, the city has long been at the epicentre of the international mineral and gold trade. The richest city in Africa by GDP and private wealth, Johannesburg functions as the economic capital of South Africa and is home to the continent's largest stock exchange, the Johannesburg Stock Exchange.",
+    "description": "Largest city in South Africa",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Johannesburg_skyline_2017.jpg/330px-Johannesburg_skyline_2017.jpg",
+    "lat": -26.20444444,
+    "lon": 28.04555556,
+    "es": {
+      "title": "Johannesburgo",
+      "url": "https://es.wikipedia.org/wiki/Johannesburgo",
+      "extract": "Johannesburgo es la capital de la provincia de Gauteng, también es la capital industrial de Sudáfrica y la ciudad más poblada, la más rica de dicho país y la cuarta economía más grande del África austral. Coloquialmente los sudafricanos le llaman Joburg, Jozi, o JHB. Asimismo, es considerada el principal centro económico y financiero del país."
+    }
+  },
   "julich": {
     "title": "Jülich",
     "url": "https://en.wikipedia.org/wiki/J%C3%BClich",
@@ -5826,6 +5947,20 @@
       "extract": "Kinmen es un pequeño archipiélago administrado por la República de China como el Condado de Kinmen. Abarca unos 153 km² y comprende las islas de Gran Kinmen, Pequeña Kinmen, Wuqiu y varios islotes; se ubica muy cerca de las costas de China continental, a menos de 2 km de Xiamen. Es reclamado por la República Popular China como parte de la prefectura de Quanzhou en la provincia de Fujian."
     }
   },
+  "kitty-hawk": {
+    "title": "Kitty Hawk, North Carolina",
+    "url": "https://en.wikipedia.org/wiki/Kitty_Hawk%2C_North_Carolina",
+    "extract": "Kitty Hawk is a town in Dare County, North Carolina, United States, located on Bodie Island within the state's Outer Banks. The population was 3,708 at the 2020 United States census. It was established in the early 18th century as Chickahawk.",
+    "description": "Town in North Carolina, United States",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Dare_County_North_Carolina_incorporated_and_unincorporated_areas_Kitty_Hawk_highlighted.svg/330px-Dare_County_North_Carolina_incorporated_and_unincorporated_areas_Kitty_Hawk_highlighted.svg.png",
+    "lat": 36.07694444,
+    "lon": -75.70472222,
+    "es": {
+      "title": "Kitty Hawk (Carolina del Norte)",
+      "url": "https://es.wikipedia.org/wiki/Kitty_Hawk_(Carolina_del_Norte)",
+      "extract": "Kitty Hawk es un pueblo ubicado en el condado de Dare en el estado estadounidense de Carolina del Norte. La localidad, en el año 2000, tenía una población de 5.897 habitantes en una superficie de 21,3 km², con una densidad de población de 141,2 personas por km².Es famosa por ser la ciudad donde los hermanos Wright hicieron el primer vuelo de la historia."
+    }
+  },
   "kliptown": {
     "title": "Kliptown",
     "url": "https://en.wikipedia.org/wiki/Kliptown",
@@ -6117,6 +6252,20 @@
       "extract": "Lagos es una ciudad portuguesa perteneciente al distrito de Faro, región del Algarve.\nEl municipio del mismo nombre al que pertenece tiene una población total de 33 500 habitantes. La ciudad en sí, histórica y turística, tiene aproximadamente 22 000 personas. La mayoría de la población vive en la costa y trabaja en turismo y servicios. La región interior, mucho menos habitada, se dedica a la agricultura y silvicultura. Lagos es una de las ciudades más visitadas en el Algarve y Portugal.[cita requerida]"
     }
   },
+  "lakehurst": {
+    "title": "Lakehurst, New Jersey",
+    "url": "https://en.wikipedia.org/wiki/Lakehurst%2C_New_Jersey",
+    "extract": "Lakehurst is a borough in Ocean County, in the U.S. state of New Jersey. As of the 2020 United States census, the borough's population was 2,636, a decrease of 18 (−0.7%) from the 2010 census count of 2,654, which in turn reflected an increase of 132 (+5.2%) from the 2,522 counted in the 2000 census.",
+    "description": "Borough in Ocean County, New Jersey, US",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Cathedral_of_the_Air_NJ1.jpg/330px-Cathedral_of_the_Air_NJ1.jpg",
+    "lat": 40.013119,
+    "lon": -74.320356,
+    "es": {
+      "title": "Lakehurst",
+      "url": "https://es.wikipedia.org/wiki/Lakehurst",
+      "extract": "Lakehurst es un borough ubicado en el condado de Ocean en el estado estadounidense de Nueva Jersey. En el año 2010 tenía una población de 2654 habitantes y una densidad poblacional de 1020 personas por km²."
+    }
+  },
   "larderello": {
     "title": "Larderello",
     "url": "https://en.wikipedia.org/wiki/Larderello",
@@ -6183,6 +6332,20 @@
       "title": "Lavinio",
       "url": "https://es.wikipedia.org/wiki/Lavinio",
       "extract": "Lavinio fue una antigua ciudad portuaria del Lacio (Latium), 13 km al sur de Roma.\nHoy día se localiza en la aldea de Pratica di Mare, en la comuna de Pomezia, provincia de Roma."
+    }
+  },
+  "le-mans": {
+    "title": "Le Mans",
+    "url": "https://en.wikipedia.org/wiki/Le_Mans",
+    "extract": "Le Mans is a city in northwestern France on the Sarthe River where it meets the Huisne. Traditionally the capital of the province of Maine, it is now the capital of the Sarthe department and the seat of the Roman Catholic diocese of Le Mans. Le Mans is a part of the Pays de la Loire region.",
+    "description": "Prefecture and commune in Pays de la Loire, France",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Montage_du_Mans.jpg/330px-Montage_du_Mans.jpg",
+    "lat": 48.0077,
+    "lon": 0.1984,
+    "es": {
+      "title": "Le Mans",
+      "url": "https://es.wikipedia.org/wiki/Le_Mans",
+      "extract": "Le Mans es una ciudad y comuna francesa, capital del departamento de Sarthe, de la región de Países del Loira. Tiene unos 150 mil habitantes y se sitúa a unos doscientos kilómetros al suroeste de París. Es mundialmente conocida por las 24 Horas de Le Mans, la carrera de automovilismo de resistencia más prestigiosa del mundo. Entre los interesados en la historia del arte, también es conocida por la arquitectura gótica de su catedral de San Julián."
     }
   },
   "legnica": {
@@ -6750,6 +6913,20 @@
       "title": "Batalla de Maipú",
       "url": "https://es.wikipedia.org/wiki/Batalla_de_Maip%C3%BA",
       "extract": "La batalla de Maipú, también conocida como batalla de Maipo, fue un enfrentamiento armado decisivo dentro del contexto de la guerra de la Independencia de Chile. Tuvo lugar el 5 de abril de 1818 en el sector conocido como Cerrillos del Maipo, al poniente de la ciudad de Santiago, donde se enfrentaron las fuerzas patriotas del Ejército Unido Libertador de Chile –formado por las tropas rioplatenses y chilenas– al mando del general José de San Martín, contra el ejército realista al mando del general Mariano Osorio, compuesto por expedicionarios del Virreinato del Perú y de España, así como por tropas de la Capitanía General de Chile."
+    }
+  },
+  "malmesbury": {
+    "title": "Malmesbury",
+    "url": "https://en.wikipedia.org/wiki/Malmesbury",
+    "extract": "Malmesbury is a town and civil parish in north Wiltshire, England, which lies approximately 14 miles (23 km) west of Swindon, 25 miles (40 km) northeast of Bristol, 9 miles (14 km) north of Chippenham and 5 miles south of Tetbury. The older part of the town is on a hilltop which is almost surrounded by the upper waters of the Bristol Avon and one of its tributaries.",
+    "description": "Town in Wiltshire, England",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Malmesbury_Abbey_west_tower.jpg/330px-Malmesbury_Abbey_west_tower.jpg",
+    "lat": 51.584,
+    "lon": -2.098,
+    "es": {
+      "title": "Malmesbury",
+      "url": "https://es.wikipedia.org/wiki/Malmesbury",
+      "extract": "Malmesbury es una localidad situada en el condado de Wiltshire, en Inglaterra, con una población estimada a mediados de 2016 de 6758 habitantes."
     }
   },
   "manama": {
@@ -9861,6 +10038,20 @@
       "extract": "Roslin es un pueblo en Midlothian, Escocia, al sur de la capital escocesa de Edimburgo. Está situado aproximadamente a 12 millas del aeropuerto de Edimburgo."
     }
   },
+  "rostock": {
+    "title": "Rostock",
+    "url": "https://en.wikipedia.org/wiki/Rostock",
+    "extract": "Rostock, officially the Hanseatic and University City of Rostock, is the largest city in the German state of Mecklenburg-Western Pomerania and lies in the Mecklenburgian part of the state, close to the border with Pomerania. With around 210,000 inhabitants, it is the third-largest city on the German Baltic coast after Kiel and Lübeck, the eighth-largest city in the area of former East Germany, as well as the 39th-largest city of Germany. Rostock was the largest coastal and most important port city in East Germany.",
+    "description": "Largest city in Mecklenburg-Vorpommern, Germany",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/2018_-_Petrikirche_-_Rostock.jpg/330px-2018_-_Petrikirche_-_Rostock.jpg",
+    "lat": 54.08333333,
+    "lon": 12.13333333,
+    "es": {
+      "title": "Rostock",
+      "url": "https://es.wikipedia.org/wiki/Rostock",
+      "extract": "Rostock es una ciudad de Alemania, en el estado federado de Mecklemburgo-Pomerania Occidental, con 206 011 habitantes (2015), siendo la cuatrigésimonovena ciudad más grande y poblada de Alemania. Está ubicada a orillas del mar Báltico, en la desembocadura del río Warnow."
+    }
+  },
   "rubicon": {
     "title": "Rubicon",
     "url": "https://en.wikipedia.org/wiki/Rubicon",
@@ -10267,6 +10458,20 @@
       "title": "Santa Marta (Colombia)",
       "url": "https://es.wikipedia.org/wiki/Santa_Marta_(Colombia)",
       "extract": "Santa Marta, oficialmente Distrito Turístico, Cultural e Histórico de Santa Marta, es un distrito de Colombia, capital del departamento del Magdalena en la Región Caribe. Fue fundada el 29 de julio de 1525 por el español Rodrigo de Bastidas, lo que la convierte en la ciudad en pie más antigua de Colombia y la segunda más antigua de América del Sur. Esta ciudad, emplazada en la bahía de su mismo nombre, es uno de los principales destinos turísticos del país por sus numerosas playas, reservas naturales, su patrimonio cultural e histórico y por ser uno de los accesos a la montaña más alta del mundo en zona costera, la Sierra Nevada de Santa Marta y a sus antiguas comunidades indígenas. Desde 1991 fue organizada constitucionalmente como Distrito Turístico, Cultural e Histórico."
+    }
+  },
+  "santa-monica": {
+    "title": "Santa Monica, California",
+    "url": "https://en.wikipedia.org/wiki/Santa_Monica%2C_California",
+    "extract": "Santa Monica is a city in Los Angeles County, California, United States. It is situated along Santa Monica Bay on California's South Coast. As of the 2020 census, Santa Monica had a population of 93,076. Companies including Hulu, Activision Blizzard, Game Show Network, Universal Music Group, Starz Entertainment, Lionsgate Studios, Illumination, and Snap Inc. are headquartered in Santa Monica.",
+    "description": "Coastal city in Los Angeles County, California",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Casa_del_Mar_Santa_Monica_%28cropped%29.jpg/330px-Casa_del_Mar_Santa_Monica_%28cropped%29.jpg",
+    "lat": 34.02194444,
+    "lon": -118.48138889,
+    "es": {
+      "title": "Santa Mónica (California)",
+      "url": "https://es.wikipedia.org/wiki/Santa_M%C3%B3nica_(California)",
+      "extract": "Santa Mónica es una ciudad situada en el condado de Los Ángeles, California, Estados Unidos. Tiene una población estimada, a mediados de 2023, de 89 922 habitantes."
     }
   },
   "santa-monica-california": {
@@ -11105,6 +11310,20 @@
       "extract": "San Agustín es una ciudad del condado de San Juan de Florida, Estados Unidos, en la región conocida como «la Primera Costa de Florida». En el censo del año 2020, la ciudad tenía una población de 14 329 habitantes. Fue fundada en septiembre de 1565 por el explorador y almirante español Pedro Menéndez de Avilés y es la ciudad de origen español y europeo más antigua del territorio continental de Estados Unidos habitada de forma permanente."
     }
   },
+  "st-johns-newfoundland": {
+    "title": "St. John's, Newfoundland and Labrador",
+    "url": "https://en.wikipedia.org/wiki/St._John's%2C_Newfoundland_and_Labrador",
+    "extract": "St. John's is the capital and largest city of the Canadian province of Newfoundland and Labrador. It is located on the eastern tip of the Avalon Peninsula on the island of Newfoundland. The city spans 446.04 square kilometres (172.22 sq mi) and is the easternmost city in North America.",
+    "description": "Capital and largest city of Newfoundland and Labrador, Canada",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/St._John%27s%2C_Newfoundland_and_Labrador_aerial_view_of_downtown_%28cropped%29.jpg/330px-St._John%27s%2C_Newfoundland_and_Labrador_aerial_view_of_downtown_%28cropped%29.jpg",
+    "lat": 47.5614,
+    "lon": -52.7119,
+    "es": {
+      "title": "San Juan de Terranova",
+      "url": "https://es.wikipedia.org/wiki/San_Juan_de_Terranova",
+      "extract": "San Juan de Terranova es la capital y mayor ciudad de la provincia canadiense de Terranova y Labrador, situada en el extremo oriental de la península de Avalon, en la isla de Terranova."
+    }
+  },
   "st-marys-city-maryland": {
     "title": "St. Mary's City, Maryland",
     "url": "https://en.wikipedia.org/wiki/St._Mary's_City%2C_Maryland",
@@ -11441,6 +11660,20 @@
       "title": "Tallin",
       "url": "https://es.wikipedia.org/wiki/Tallin",
       "extract": "Tallin es la capital de la República de Estonia y del condado de Harju. Ocupa una superficie de 159,3 km² en los que habitan 446 055 habitantes, lo que la convierte en la ciudad más poblada de Estonia y su principal puerto. Está situada en la costa norte del país, a orillas del golfo de Finlandia, a 80 km al sur de Helsinki, situada en la orilla opuesta del golfo."
+    }
+  },
+  "tampa": {
+    "title": "Tampa, Florida",
+    "url": "https://en.wikipedia.org/wiki/Tampa%2C_Florida",
+    "extract": "Tampa is a city on the Gulf Coast of the U.S. state of Florida and the county seat of Hillsborough County. Tampa's borders include the north shore of Tampa Bay and the east shore of Old Tampa Bay. It is the third-most populous city in Florida and the 49th-most populous city in the U.S., with a population of 403,364 at the 2020 census. The Tampa Bay metropolitan area, at over 3.42 million residents, is the second-largest metropolitan area in Florida and 17th-largest metropolitan area in the United States. The Greater Tampa Bay area has over 4 million residents and generally includes the Tampa and Sarasota metro areas.",
+    "description": "City in the United States",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Downtown_Tampa%2C_Florida.jpg/330px-Downtown_Tampa%2C_Florida.jpg",
+    "lat": 27.945,
+    "lon": -82.45833333,
+    "es": {
+      "title": "Tampa",
+      "url": "https://es.wikipedia.org/wiki/Tampa",
+      "extract": "Tampa es una ciudad de los Estados Unidos situada en el condado de Hillsborough, en la costa oeste de Florida y sede además del condado. Según censo de 2010, la población dentro de los límites de la ciudad alcanza la cifra de 335.709 habitantes, ocupando la tercera posición en Florida, detrás de Jacksonville y Miami. Tampa forma parte del área metropolitana conocida como Tampa Bay o Área de la Bahía de Tampa, integrada a su vez por el conglomerado Tampa, San Petersburgo, Clearwater en el que viven un total de 2,5 millones de personas y que la convierte en la segunda mayor aglomeración urbana del estado y el tercer lugar en todo el Sudeste de Estados Unidos."
     }
   },
   "tangier": {
@@ -12045,6 +12278,20 @@
       "title": "Laura de la Trinidad y San Sergio",
       "url": "https://es.wikipedia.org/wiki/Laura_de_la_Trinidad_y_San_Sergio",
       "extract": "El monasterio de la Trinidad y San Sergio en la ciudad de Sérguiyev Posad es un importante monasterio ruso y centro espiritual de la iglesia ortodoxa rusa, dedicado a San Sergio de Rádonezh. Sérguiev Posad se encuentra a unos 70 kilómetros al noreste de Moscú en la carretera que va a Yaroslavl. Actualmente alberga a unos 300 monjes. Según la Unesco, que lo declaró Patrimonio de la Humanidad en 1993, se trata de «un buen ejemplo de monasterio ortodoxo en funcionamiento, con rasgos militares típicos de los siglos XV al XVIII, período durante el que se desarrolló»."
+    }
+  },
+  "tripoli": {
+    "title": "Tripoli, Libya",
+    "url": "https://en.wikipedia.org/wiki/Tripoli%2C_Libya",
+    "extract": "Tripoli, historically known as Tripoli-of-the-West, is the capital and largest city of Libya, with a population of about 3.246 million people in 2021. It is located in the northwest of Libya on the edge of the desert, on a point of rocky land projecting into the Mediterranean Sea and forming a bay. It includes the port of Tripoli and the country's largest commercial and manufacturing center. It is also the site of the University of Tripoli.",
+    "description": "Capital and most populous city of Libya",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Tripoli_at_night.jpg/330px-Tripoli_at_night.jpg",
+    "lat": 32.8875,
+    "lon": 13.1875,
+    "es": {
+      "title": "Trípoli",
+      "url": "https://es.wikipedia.org/wiki/Tr%C3%ADpoli",
+      "extract": "Trípoli es la capital y la ciudad más poblada de Libia. Es, además, la sede del Gobierno central y la administración. Tiene una población de cerca de 1 690 000 habitantes y está situada en el noroeste del país, en la costa mediterránea. Trípoli fue fundada en el siglo VII a. C. por los fenicios, quienes la llamaron Oea. Más tarde, con la llegada de los romanos, la ciudad adquirió el estatus de ciudad romana más importante del continente africano. Por la ciudad fueron pasando cronológica e históricamente, además de los bereberes autóctonos del territorio, vándalos, bizantinos, árabes, españoles, turcos e italianos. Durante el dominio colonial italiano, la ciudad fue hecha capital del recién creado estado de Libia. El país logró la independencia en 1951."
     }
   },
   "troy": {

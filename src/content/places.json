@@ -278,6 +278,15 @@
       }
     }
   },
+  "annonay": {
+    "label": "Annonay",
+    "wikipedia": "Annonay",
+    "translations": {
+      "es": {
+        "label": "Annonay"
+      }
+    }
+  },
   "antikythera": {
     "label": "Antikythera",
     "wikipedia": "Antikythera",
@@ -1232,6 +1241,15 @@
       }
     }
   },
+  "brompton-by-sawdon": {
+    "label": "Brompton-by-Sawdon",
+    "wikipedia": "Brompton-by-Sawdon",
+    "translations": {
+      "es": {
+        "label": "Brompton-by-Sawdon"
+      }
+    }
+  },
   "bromsebro": {
     "label": "Brömsebro",
     "wikipedia": "Brömsebro",
@@ -1382,6 +1400,15 @@
     "translations": {
       "es": {
         "label": "Cajamarca"
+      }
+    }
+  },
+  "calais": {
+    "label": "Calais",
+    "wikipedia": "Calais",
+    "translations": {
+      "es": {
+        "label": "Calais"
       }
     }
   },
@@ -1796,6 +1823,15 @@
     "translations": {
       "es": {
         "label": "Cleveland"
+      }
+    }
+  },
+  "clifden": {
+    "label": "Clifden",
+    "wikipedia": "Clifden",
+    "translations": {
+      "es": {
+        "label": "Clifden"
       }
     }
   },
@@ -2330,6 +2366,15 @@
       }
     }
   },
+  "dover": {
+    "label": "Dover",
+    "wikipedia": "Dover",
+    "translations": {
+      "es": {
+        "label": "Dover"
+      }
+    }
+  },
   "down-house": {
     "label": "Down House",
     "wikipedia": "Down House",
@@ -2408,6 +2453,15 @@
     "translations": {
       "es": {
         "label": "Edimburgo"
+      }
+    }
+  },
+  "edwards-air-force-base": {
+    "label": "Edwards Air Force Base",
+    "wikipedia": "Edwards Air Force Base",
+    "translations": {
+      "es": {
+        "label": "Base de la Fuerza Aérea Edwards"
       }
     }
   },
@@ -2687,6 +2741,15 @@
     "translations": {
       "es": {
         "label": "Friburgo"
+      }
+    }
+  },
+  "friedrichshafen": {
+    "label": "Friedrichshafen",
+    "wikipedia": "Friedrichshafen",
+    "translations": {
+      "es": {
+        "label": "Friedrichshafen"
       }
     }
   },
@@ -3176,6 +3239,15 @@
       }
     }
   },
+  "harbour-grace": {
+    "label": "Harbour Grace",
+    "wikipedia": "Harbour Grace",
+    "translations": {
+      "es": {
+        "label": "Harbour Grace"
+      }
+    }
+  },
   "harpers-ferry-west-virginia": {
     "label": "Harpers Ferry, West Virginia",
     "wikipedia": "Harpers Ferry, West Virginia",
@@ -3581,6 +3653,15 @@
       }
     }
   },
+  "johannesburg": {
+    "label": "Johannesburg",
+    "wikipedia": "Johannesburg",
+    "translations": {
+      "es": {
+        "label": "Johannesburgo"
+      }
+    }
+  },
   "julich": {
     "label": "Jülich",
     "wikipedia": "Jülich",
@@ -3851,6 +3932,15 @@
       }
     }
   },
+  "kitty-hawk": {
+    "label": "Kitty Hawk, North Carolina",
+    "wikipedia": "Kitty Hawk, North Carolina",
+    "translations": {
+      "es": {
+        "label": "Kitty Hawk, Carolina del Norte"
+      }
+    }
+  },
   "kliptown": {
     "label": "Kliptown",
     "wikipedia": "Kliptown",
@@ -4040,6 +4130,15 @@
       }
     }
   },
+  "lakehurst": {
+    "label": "Lakehurst, New Jersey",
+    "wikipedia": "Lakehurst, New Jersey",
+    "translations": {
+      "es": {
+        "label": "Lakehurst, Nueva Jersey"
+      }
+    }
+  },
   "larderello": {
     "label": "Larderello",
     "wikipedia": "Larderello",
@@ -4082,6 +4181,15 @@
     "translations": {
       "es": {
         "label": "Lavinio"
+      }
+    }
+  },
+  "le-mans": {
+    "label": "Le Mans",
+    "wikipedia": "Le Mans",
+    "translations": {
+      "es": {
+        "label": "Le Mans"
       }
     }
   },
@@ -4451,6 +4559,15 @@
     "translations": {
       "es": {
         "label": "Maipú"
+      }
+    }
+  },
+  "malmesbury": {
+    "label": "Malmesbury",
+    "wikipedia": "Malmesbury",
+    "translations": {
+      "es": {
+        "label": "Malmesbury"
       }
     }
   },
@@ -6506,6 +6623,15 @@
       }
     }
   },
+  "rostock": {
+    "label": "Rostock",
+    "wikipedia": "Rostock",
+    "translations": {
+      "es": {
+        "label": "Rostock"
+      }
+    }
+  },
   "rubicon": {
     "label": "Rubicon",
     "wikipedia": "Rubicon",
@@ -6773,6 +6899,15 @@
     "translations": {
       "es": {
         "label": "Santa Marta"
+      }
+    }
+  },
+  "santa-monica": {
+    "label": "Santa Monica, California",
+    "wikipedia": "Santa Monica, California",
+    "translations": {
+      "es": {
+        "label": "Santa Mónica"
       }
     }
   },
@@ -7325,6 +7460,15 @@
       }
     }
   },
+  "st-johns-newfoundland": {
+    "label": "St. John's, Newfoundland and Labrador",
+    "wikipedia": "St. John's, Newfoundland and Labrador",
+    "translations": {
+      "es": {
+        "label": "San Juan de Terranova"
+      }
+    }
+  },
   "st-marys-city-maryland": {
     "label": "St. Mary's City, Maryland",
     "wikipedia": "St. Mary's City, Maryland",
@@ -7547,6 +7691,15 @@
     "translations": {
       "es": {
         "label": "Tallin"
+      }
+    }
+  },
+  "tampa": {
+    "label": "Tampa, Florida",
+    "wikipedia": "Tampa, Florida",
+    "translations": {
+      "es": {
+        "label": "Tampa"
       }
     }
   },
@@ -7943,6 +8096,15 @@
     "translations": {
       "es": {
         "label": "Lavra de la Trinidad y San Sergio"
+      }
+    }
+  },
+  "tripoli": {
+    "label": "Tripoli",
+    "wikipedia": "Tripoli, Libya",
+    "translations": {
+      "es": {
+        "label": "Trípoli"
       }
     }
   },

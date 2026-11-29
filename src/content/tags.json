@@ -340,6 +340,21 @@
       }
     }
   },
+  "aviation": {
+    "label": "Aviation",
+    "color": "#1f9bd1",
+    "description": "The invention and growth of flight, from balloons and gliders to powered aeroplanes, airlines and supersonic jets.",
+    "categories": [
+      "Knowledge",
+      "Material culture"
+    ],
+    "translations": {
+      "es": {
+        "label": "Aviación",
+        "description": "La invención y el desarrollo del vuelo, desde globos y planeadores hasta aviones motorizados, aerolíneas y reactores supersónicos."
+      }
+    }
+  },
   "aztec-empire": {
     "label": "Aztec Empire",
     "color": "#8e0000",
