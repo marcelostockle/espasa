@@ -4193,6 +4193,15 @@
       }
     }
   },
+  "leeds": {
+    "label": "Leeds",
+    "wikipedia": "Leeds",
+    "translations": {
+      "es": {
+        "label": "Leeds"
+      }
+    }
+  },
   "legnica": {
     "label": "Legnica",
     "wikipedia": "Legnica",
@@ -5732,6 +5741,15 @@
       }
     }
   },
+  "palo-alto": {
+    "label": "Palo Alto, California",
+    "wikipedia": "Palo Alto, California",
+    "translations": {
+      "es": {
+        "label": "Palo Alto, California"
+      }
+    }
+  },
   "panama-city": {
     "label": "Panama City",
     "wikipedia": "Panama City",
@@ -6539,6 +6557,15 @@
     "translations": {
       "es": {
         "label": "Isla Robben"
+      }
+    }
+  },
+  "rochester-new-york": {
+    "label": "Rochester, New York",
+    "wikipedia": "Rochester, New York",
+    "translations": {
+      "es": {
+        "label": "Rochester, Nueva York"
       }
     }
   },

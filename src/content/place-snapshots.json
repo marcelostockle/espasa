@@ -6348,6 +6348,20 @@
       "extract": "Le Mans es una ciudad y comuna francesa, capital del departamento de Sarthe, de la región de Países del Loira. Tiene unos 150 mil habitantes y se sitúa a unos doscientos kilómetros al suroeste de París. Es mundialmente conocida por las 24 Horas de Le Mans, la carrera de automovilismo de resistencia más prestigiosa del mundo. Entre los interesados en la historia del arte, también es conocida por la arquitectura gótica de su catedral de San Julián."
     }
   },
+  "leeds": {
+    "title": "Leeds",
+    "url": "https://en.wikipedia.org/wiki/Leeds",
+    "extract": "Leeds is a city in West Yorkshire, England. It is the largest settlement in Yorkshire and the administrative centre of the City of Leeds Metropolitan Borough, which is the second most populous district in the United Kingdom. It is built around the River Aire and is in the eastern foothills of the Pennines. The city was a small manorial borough in the 13th century and a market town in the 16th century. Leeds expanded in the 17th and 18th centuries by becoming a major production and trading centre. It was awarded a city charter in 1893 by Queen Victoria.",
+    "description": "City in West Yorkshire, England",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Leeds_CBD_at_night.jpg/330px-Leeds_CBD_at_night.jpg",
+    "lat": 53.7975,
+    "lon": -1.54361111,
+    "es": {
+      "title": "Leeds",
+      "url": "https://es.wikipedia.org/wiki/Leeds",
+      "extract": "Leeds  es una ciudad y un importante centro metropolitano en Yorkshire del Oeste, en la zona norte de Inglaterra. Está ubicada sobre el río Aire. Antiguamente formaba parte del West Riding of Yorkshire. La historia escrita de Leeds se remonta al siglo V, cuando el reino de Elmet estaba cubierto por bosques de \"Loidis\", lo que dio origen al nombre Leeds."
+    }
+  },
   "legnica": {
     "title": "Legnica",
     "url": "https://en.wikipedia.org/wiki/Legnica",
@@ -8694,6 +8708,20 @@
       "extract": "Palermo es una ciudad italiana, capital de la región autónoma de Sicilia y de la Ciudad Metropolitana de Palermo. Tiene una población estimada, a fines de diciembre de 2024, de 625 956 habitantes."
     }
   },
+  "palo-alto": {
+    "title": "Palo Alto, California",
+    "url": "https://en.wikipedia.org/wiki/Palo_Alto%2C_California",
+    "extract": "Palo Alto is a charter city in northwestern Santa Clara County, California, United States. Part of the San Francisco Bay Area, it is named after a coastal redwood tree known as El Palo Alto. The population was 68,572 as of the 2020 United States census.",
+    "description": "City in California, United States",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Ramona_Street_Architectural_District%2C_261_Hamilton_St.%2C_Palo_Alto%2C_CA_5-27-2012_2-20-25_PM.JPG/330px-Ramona_Street_Architectural_District%2C_261_Hamilton_St.%2C_Palo_Alto%2C_CA_5-27-2012_2-20-25_PM.JPG",
+    "lat": 37.44444444,
+    "lon": -122.16,
+    "es": {
+      "title": "Palo Alto",
+      "url": "https://es.wikipedia.org/wiki/Palo_Alto",
+      "extract": "Palo Alto es una ciudad del condado de Santa Clara, en el estado de California. Se encuentra en el Área de la Bahía de San Francisco, en el extremo norte de Silicon Valley, cerca de la Universidad Stanford. Muchas empresas de tecnología, como Hewlett-Packard y Xerox, tienen su sede en Palo Alto. Según el censo de 2000 tenía una población de 58 598, y en 2005 contaba con 56 993 habitantes."
+    }
+  },
   "panama-city": {
     "title": "Panama City",
     "url": "https://en.wikipedia.org/wiki/Panama_City",
@@ -9911,6 +9939,20 @@
       "title": "Isla Robben",
       "url": "https://es.wikipedia.org/wiki/Isla_Robben",
       "extract": "La isla Robben es una isla en Table Bay, a 12 km de la costa de Ciudad del Cabo, la provincia Occidental del Cabo, Sudáfrica. El nombre en neerlandés significa ‘isla de las focas’."
+    }
+  },
+  "rochester-new-york": {
+    "title": "Rochester, New York",
+    "url": "https://en.wikipedia.org/wiki/Rochester%2C_New_York",
+    "extract": "Rochester is a city in and the county seat of Monroe County, New York, United States. It is the fourth-most populous city in New York, with a population of 211,328 at the 2020 census. The Rochester metropolitan area in Western New York has an estimated 1.05 million residents and is the 54th-largest metropolitan area in the U.S. Throughout its history, Rochester has acquired several nicknames based on local industries; it has been known as \"the Flour City\" and \"the Flower City\" for its dual role in flour production and floriculture, and as the \"World's Image Center\" for its association with film, optics, and photography.",
+    "description": "City in New York, United States",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Downtown_Rochester%2C_NY_HDR_by_patrickashley.jpg/330px-Downtown_Rochester%2C_NY_HDR_by_patrickashley.jpg",
+    "lat": 43.16555556,
+    "lon": -77.61611111,
+    "es": {
+      "title": "Rochester (Nueva York)",
+      "url": "https://es.wikipedia.org/wiki/Rochester_(Nueva_York)",
+      "extract": "Rochester es una ciudad en el estado estadounidense de Nueva York, la sede del condado de Monroe y la cuarta más poblada del estado, después de la ciudad de Nueva York, Búfalo y Yonkers, con una población de 211,328 habitantes en 2020. La ciudad de Rochester forma el núcleo de un área metropolitana más grande con una población de 1 millón de personas, en seis condados. La ciudad fue una de las primeras ciudades en auge de los Estados Unidos, inicialmente debido al fértil valle del río Genesee, que dio lugar a numerosos molinos harineros, y luego como un centro de fabricación, lo que estimuló un rápido crecimiento de la población."
     }
   },
   "rockefeller-university": {

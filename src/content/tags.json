@@ -873,6 +873,21 @@
       }
     }
   },
+  "cinema": {
+    "label": "Cinema",
+    "color": "#e0457b",
+    "description": "The invention of moving images and the film industry, from optical toys and motion photography to the first public screenings and later cinema.",
+    "categories": [
+      "Culture",
+      "Material culture"
+    ],
+    "translations": {
+      "es": {
+        "label": "Cine",
+        "description": "La invención de las imágenes en movimiento y de la industria del cine, desde los juguetes ópticos y la fotografía del movimiento hasta las primeras proyecciones públicas y el cine posterior."
+      }
+    }
+  },
   "civil-rights": {
     "label": "Civil rights",
     "color": "#2a8c82",
