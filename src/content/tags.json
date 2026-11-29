@@ -4822,6 +4822,21 @@
       }
     }
   },
+  "television": {
+    "label": "Television",
+    "color": "#3b7ddd",
+    "description": "Television as a medium: its technology, spread across countries and homes, regulation and political and cultural effects, not individual programmes or channels.",
+    "categories": [
+      "Culture",
+      "Material culture"
+    ],
+    "translations": {
+      "es": {
+        "label": "Televisión",
+        "description": "La televisión como medio: su tecnología, su difusión por países y hogares, su regulación y sus efectos políticos y culturales, sin centrarse en programas ni canales concretos."
+      }
+    }
+  },
   "thebes": {
     "label": "Thebes",
     "color": "#961e6e",

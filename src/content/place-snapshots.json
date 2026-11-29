@@ -232,6 +232,20 @@
       "extract": "Alesia fue la capital de los mandubios, una de las tribus galas aliadas con los poderosos heduos, y después de la conquista de Julio César una ciudad romana (oppidum) en la Galia. Ha habido excavaciones arqueológicas desde la época de Napoleón III en Alise-Sainte-Reine un pequeño pueblo situado a diez kilómetros al nordeste de Semur-en-Auxois en Côte d'Or, que han pretendido que allí se ubicaba la Alesia histórica. Continuamente se hacen nuevos descubrimientos sobre este asentamiento galorromano en la meseta de Mont-Auxois. Como resultado de las últimas excavaciones, se encontró un hallazgo regalado al museo que hay allí con la inscripción: IN ALISIIA, que finalmente despejaron las dudas de algunos arqueólogos sobre la identidad de la ciudad."
     }
   },
+  "alexandra-palace": {
+    "title": "Alexandra Palace",
+    "url": "https://en.wikipedia.org/wiki/Alexandra_Palace",
+    "extract": "Alexandra Palace is an entertainment and sports venue in north London, situated between Wood Green and Muswell Hill in the London Borough of Haringey. A Grade II listed building, it is built on the site of Tottenham Wood and the later Tottenham Wood Farm. It was designed by John Johnson and Alfred Meeson. It opened in 1873 but following a fire two weeks after its opening, was rebuilt by Johnson. It was intended as \"the People's Palace\" and it is often referred to by the nickname \"Ally Pally\".",
+    "description": "Listed entertainment and sports venue in London",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/APalace_1.jpg/330px-APalace_1.jpg",
+    "lat": 51.59416667,
+    "lon": -0.13083333,
+    "es": {
+      "title": "Alexandra Palace",
+      "url": "https://es.wikipedia.org/wiki/Alexandra_Palace",
+      "extract": "Alexandra Palace es un espacio histórico de ocio, cultura y entretenimiento, situado en Alexandra Park, en el norte de la ciudad de Londres, entre los distritos de Muswell Hill y Wood Green. Su construcción se terminó en 1873, aunque pocas semanas después de su inauguración lo asoló un incendio. Se reabrió en 1875."
+    }
+  },
   "alexandria": {
     "title": "Alexandria",
     "url": "https://en.wikipedia.org/wiki/Alexandria",
@@ -3319,6 +3333,20 @@
       "extract": "Dali es un municipio bajo la jurisdicción de la ciudad-prefectura de Dali en la provincia de Yunnan, al sur de la República Popular China. Está ubicada al oeste de las montañas Cangshan y al este del Lago Erhai. Es un importante asentamiento de las minorías bai y yi aunque también hay grupos de tibetanos, hui, han y naxi. Su área es de 1739 km² y su población total para 2020 superó los 770 mil habitantes."
     }
   },
+  "dallas": {
+    "title": "Dallas",
+    "url": "https://en.wikipedia.org/wiki/Dallas",
+    "extract": "Dallas is a city in the U.S. state of Texas. Located in northern Texas, it is the ninth-most populous city in the United States and third-most populous city in Texas, with a population of 1.3 million at the 2020 census. Along with the city of Fort Worth, Dallas anchors the Dallas–Fort Worth metroplex, the fourth-most populous metropolitan area in the U.S. and the most populous metropolitan area in Texas, at 8.5 million people. Dallas is a core city of the largest metropolitan area in the Southern U.S. and the largest inland metropolitan area in the U.S. that lacks any navigable link to the sea. It is the seat of Dallas County, covering nearly 386 square miles (1,000 km2) and extending into Collin, Denton, Kaufman, and Rockwall counties.",
+    "description": "City in Texas, United States",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Dallas_Texas_skyline_from_Reunion_Tower_September_2025_%28cropped%29.png/330px-Dallas_Texas_skyline_from_Reunion_Tower_September_2025_%28cropped%29.png",
+    "lat": 32.77916667,
+    "lon": -96.80888889,
+    "es": {
+      "title": "Dallas",
+      "url": "https://es.wikipedia.org/wiki/Dallas",
+      "extract": "Dallas es una ciudad ubicada en el condado de Dallas y algunas partes de la ciudad se sitúan en los condados de Collin, Denton, Kaufman y Rockwall en el estado estadounidense de Texas. En el Censo de 2010 contaba con una población de 1 197 816 habitantes y una densidad poblacional de 1198.61 hab./km², lo cual la constituyó en la ciudad más poblada del área metropolitana con un total de 6 810 913 habitantes a partir del 1 de julio de 2013. La ciudad es la tercera más grande de Texas, después de Houston y San Antonio; su área metropolitana es la más grande en el estado texano y la más grande del país después de las áreas metropolitanas de Nueva York, Los Ángeles y Chicago."
+    }
+  },
   "damascus": {
     "title": "Damascus",
     "url": "https://en.wikipedia.org/wiki/Damascus",
@@ -5281,6 +5309,20 @@
       "title": "Hynčice",
       "url": "https://es.wikipedia.org/wiki/Hyn%C4%8Dice",
       "extract": "Hynčice es un pueblo de la República Checa."
+    }
+  },
+  "ibadan": {
+    "title": "Ibadan",
+    "url": "https://en.wikipedia.org/wiki/Ibadan",
+    "extract": "Ibadan is the capital and most populous city of Oyo State in Nigeria. It is one of the largest cities by population in Nigeria with a population of 4.3 million within its metropolitan area. At 3,080 square kilometres (1,190 mi2) it is the country's largest city by land area. At the time of Nigeria's independence in 1960, Ibadan was the largest and most populous city in the country, and the second-most populous in Africa behind Cairo. Ibadan is ranked one of the fastest-growing cities in sub-Saharan Africa, according to the UN Human Settlements Program (2022). It is also ranked third in Nigeria and fifth in West Africa in the tech startups index. Ibadan joined the UNESCO Global Network of Learning Cities in 2016. During the 19th century, Ibadan was the capital of the Ibadan Republic, one of the most powerful states of contemporary Yorubaland.",
+    "description": "Capital city of Oyo State, Nigeria",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Aerial_view_of_the_National_Museum_of_Unity%2C_Aleshinloye%2C_Ibadan_2024-06-02.jpg/330px-Aerial_view_of_the_National_Museum_of_Unity%2C_Aleshinloye%2C_Ibadan_2024-06-02.jpg",
+    "lat": 7.39638889,
+    "lon": 3.91666667,
+    "es": {
+      "title": "Ibadán",
+      "url": "https://es.wikipedia.org/wiki/Ibad%C3%A1n",
+      "extract": "Ibadán es la segunda ciudad más grande de Nigeria, por detrás de Lagos, además de ser la capital del estado de Oyo. Cuenta con 2 550 593 habitantes y fue fundada por el pueblo yoruba en 1830."
     }
   },
   "idumea": {
@@ -7451,6 +7493,20 @@
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/DE_Methonis_Pierias.svg/330px-DE_Methonis_Pierias.svg.png",
     "lat": 40.43333333,
     "lon": 22.58333333
+  },
+  "mexico-city": {
+    "title": "Mexico City",
+    "url": "https://en.wikipedia.org/wiki/Mexico_City",
+    "extract": "Mexico City is the capital and largest city of Mexico, as well as the most populous city in North America. It is one of the world's leading cultural and financial centers and, according to the Globalization and World Cities Research Network's 2024 ranking, is classified as an Alpha world city. Located in the Valley of Mexico on the high Mexican Central Plateau, the city sits at an altitude of 2,240 meters. It is divided into 16 boroughs, or alcaldías, which are further subdivided into neighborhoods, or colonias.",
+    "description": "Capital and most populous city of Mexico",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Sobrevuelos_CDMX_HJ2A4913_%2825514321687%29_%28cropped%29.jpg/330px-Sobrevuelos_CDMX_HJ2A4913_%2825514321687%29_%28cropped%29.jpg",
+    "lat": 19.43333333,
+    "lon": -99.13333333,
+    "es": {
+      "title": "Ciudad de México",
+      "url": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico",
+      "extract": "La Ciudad de México, antes denominada también México, Distrito Federal, es la capital de los Estados Unidos Mexicanos, sede de los Poderes de la Unión y una de las entidades federativas que, junto con los treinta y un estados, conforman el país. Está dividida en dieciséis demarcaciones territoriales. Se localiza en el valle de México en la región centro sur del país; colinda al norte, oeste y este con el Estado de México y al sur con Morelos. Tiene una extensión territorial de 1495 km², lo que representa el 0.1 % del territorio nacional, siendo la entidad más pequeña del país."
+    }
   },
   "middelburg": {
     "title": "Middelburg, Zeeland",

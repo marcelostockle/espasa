@@ -152,6 +152,15 @@
       }
     }
   },
+  "alexandra-palace": {
+    "label": "Alexandra Palace",
+    "wikipedia": "Alexandra Palace",
+    "translations": {
+      "es": {
+        "label": "Alexandra Palace"
+      }
+    }
+  },
   "alexandria": {
     "label": "Alexandria",
     "wikipedia": "Alexandria",
@@ -2186,6 +2195,15 @@
       }
     }
   },
+  "dallas": {
+    "label": "Dallas",
+    "wikipedia": "Dallas",
+    "translations": {
+      "es": {
+        "label": "Dallas"
+      }
+    }
+  },
   "damascus": {
     "label": "Damascus",
     "wikipedia": "Damascus",
@@ -3488,6 +3506,15 @@
     "translations": {
       "es": {
         "label": "Hynčice (Heinzendorf)"
+      }
+    }
+  },
+  "ibadan": {
+    "label": "Ibadan",
+    "wikipedia": "Ibadan",
+    "translations": {
+      "es": {
+        "label": "Ibadán"
       }
     }
   },
@@ -4910,6 +4937,15 @@
     "translations": {
       "es": {
         "label": "Metone (Pieria)"
+      }
+    }
+  },
+  "mexico-city": {
+    "label": "Mexico City",
+    "wikipedia": "Mexico City",
+    "translations": {
+      "es": {
+        "label": "Ciudad de México"
       }
     }
   },
