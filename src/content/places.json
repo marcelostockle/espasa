@@ -980,6 +980,15 @@
       }
     }
   },
+  "bethel-new-york": {
+    "label": "Bethel, New York",
+    "wikipedia": "Bethel, New York",
+    "translations": {
+      "es": {
+        "label": "Bethel, Nueva York"
+      }
+    }
+  },
   "bethesda": {
     "label": "Bethesda",
     "wikipedia": "Bethesda, Maryland",
@@ -4850,6 +4859,15 @@
       }
     }
   },
+  "melbourne": {
+    "label": "Melbourne",
+    "wikipedia": "Melbourne",
+    "translations": {
+      "es": {
+        "label": "Melbourne"
+      }
+    }
+  },
   "melos": {
     "label": "Melos (Milos)",
     "wikipedia": "Milos",
@@ -4949,6 +4967,15 @@
       }
     }
   },
+  "miami": {
+    "label": "Miami",
+    "wikipedia": "Miami",
+    "translations": {
+      "es": {
+        "label": "Miami"
+      }
+    }
+  },
   "middelburg": {
     "label": "Middelburg",
     "wikipedia": "Middelburg, Zeeland",
@@ -5000,6 +5027,15 @@
     "translations": {
       "es": {
         "label": "Mileto"
+      }
+    }
+  },
+  "minneapolis": {
+    "label": "Minneapolis",
+    "wikipedia": "Minneapolis",
+    "translations": {
+      "es": {
+        "label": "Mineápolis"
       }
     }
   },

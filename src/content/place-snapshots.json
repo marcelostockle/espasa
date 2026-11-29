@@ -1487,6 +1487,20 @@
     "lat": 31.87722222,
     "lon": 35.11861111
   },
+  "bethel-new-york": {
+    "title": "Bethel, New York",
+    "url": "https://en.wikipedia.org/wiki/Bethel%2C_New_York",
+    "extract": "Bethel is a town in Sullivan County, New York, United States. The population was estimated at 3,959 in 2020. The town received worldwide attention after it served as the location of Woodstock in 1969, which was originally planned for Wallkill, New York, but was relocated to Bethel after Wallkill withdrew.",
+    "description": "Town in New York, United States",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/1969_Woodstock_Monument.jpg/330px-1969_Woodstock_Monument.jpg",
+    "lat": 41.68083333,
+    "lon": -74.86583333,
+    "es": {
+      "title": "Bethel (Nueva York)",
+      "url": "https://es.wikipedia.org/wiki/Bethel_(Nueva_York)",
+      "extract": "Bethel es un pueblo ubicado en el condado de Sullivan en el estado estadounidense de Nueva York. En el año 2007 tenía una población de 4,532 habitantes y una densidad poblacional de 20.5 personas por km²."
+    }
+  },
   "bethesda": {
     "title": "Bethesda, Maryland",
     "url": "https://en.wikipedia.org/wiki/Bethesda%2C_Maryland",
@@ -7359,6 +7373,20 @@
       "extract": "Megalópolis es un municipio y una población de Grecia situado en Arcadia, en el Peloponeso, en el valle del Alfeo. Su nombre quiere decir «la gran ciudad» como la denominó Pausanias. En el periodo de dominación del Imperio otomano se llamaba Sinano (Σινάνο), hasta que recuperó el nombre de Megalópolis en 1836."
     }
   },
+  "melbourne": {
+    "title": "Melbourne",
+    "url": "https://en.wikipedia.org/wiki/Melbourne",
+    "extract": "Melbourne is the capital and most populous city of the Australian state of Victoria and the second-most populous city in Australia. The city's name generally refers to a 9,993-square-kilometre (3,858 sq mi) area, comprising an urban agglomeration of 30 local government areas. The name is also used specifically to refer to the local government area, also named the City of Melbourne, whose administrative area is centred on the Melbourne central business district and some immediate surrounds.",
+    "description": "Capital city of Victoria, Australia",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Melbourne_skyline_sor.jpg/330px-Melbourne_skyline_sor.jpg",
+    "lat": -37.81416667,
+    "lon": 144.96305556,
+    "es": {
+      "title": "Melbourne",
+      "url": "https://es.wikipedia.org/wiki/Melbourne",
+      "extract": "Melbourne es la capital del estado australiano de Victoria y es la segunda ciudad más poblada de Australia y Oceanía. Fue la capital de Australia entre 1901 y 1927, cuando se trasladó a la ciudad planificada de Canberra. Escogida desde 2011 como la mejor ciudad del mundo para vivir, por sus altos niveles de calidad de vida y bajos niveles de pobreza, ha sido además seleccionada como favorita en lugares para conocer por los turistas. Como Área Urbana Significativa, se convirtió en la ciudad más poblada del país, tras superar a Sídney bajo un criterio técnico específico en 2023. Se encuentra en el curso inferior del río Yarra y las costas de la bahía Port Phillip, al norte y al este. El nombre de Melbourne sirve, también, para denominar la región geográfica del Gran Melbourne. Hoy en día, la ciudad es un importante centro de comercio, industria y actividad cultural."
+    }
+  },
   "melos": {
     "title": "Milos",
     "url": "https://en.wikipedia.org/wiki/Milos",
@@ -7508,6 +7536,20 @@
       "extract": "La Ciudad de México, antes denominada también México, Distrito Federal, es la capital de los Estados Unidos Mexicanos, sede de los Poderes de la Unión y una de las entidades federativas que, junto con los treinta y un estados, conforman el país. Está dividida en dieciséis demarcaciones territoriales. Se localiza en el valle de México en la región centro sur del país; colinda al norte, oeste y este con el Estado de México y al sur con Morelos. Tiene una extensión territorial de 1495 km², lo que representa el 0.1 % del territorio nacional, siendo la entidad más pequeña del país."
     }
   },
+  "miami": {
+    "title": "Miami",
+    "url": "https://en.wikipedia.org/wiki/Miami",
+    "extract": "Miami is a coastal city in the southeast portion of the U.S. state of Florida, and the county seat of Miami-Dade County. It is the second-most populous city proper in Florida, with a population of 442,241 at the 2020 census. The Miami metropolitan area in South Florida has an estimated 6.39 million residents, ranking as the fifth-largest metropolitan area in the Southeast and eighth-largest metropolitan area in the United States. According to the Globalization and World Cities (GaWC) Research Network, Miami is classified as a Beta+ global city. Miami has the third-largest skyline in the U.S. with over 300 high-rises, 70 of which exceed 492 ft (150 m).",
+    "description": "City in Florida, United States",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Miami%2C_Florida%2C_Skyline_4.jpg/330px-Miami%2C_Florida%2C_Skyline_4.jpg",
+    "lat": 25.77416667,
+    "lon": -80.19361111,
+    "es": {
+      "title": "Miami",
+      "url": "https://es.wikipedia.org/wiki/Miami",
+      "extract": "Miami, anteriormente Mayami en español, es una ciudad portuaria ubicada en la costa sureste de Florida, Estados Unidos, alrededor del río Miami, entre los Everglades y el océano Atlántico. Es la sede del condado de Miami-Dade, y por tanto, la principal, más céntrica y más poblada ciudad del área metropolitana de Miami. Fue fundada el 28 de julio de 1896 y según el censo de 2020 cuenta con una población de 442 241; su área metropolitana engloba a más de 6,1 millones de habitantes. La Oficina del censo de Estados Unidos ha calculado que Miami se convirtió en la novena área metropolitana más grande del país, detrás de Nueva York, Los Ángeles, Chicago, Dallas, Houston, Washington D. C., Filadelfia y Atlanta."
+    }
+  },
   "middelburg": {
     "title": "Middelburg, Zeeland",
     "url": "https://en.wikipedia.org/wiki/Middelburg%2C_Zeeland",
@@ -7585,6 +7627,20 @@
       "title": "Mileto",
       "url": "https://es.wikipedia.org/wiki/Mileto",
       "extract": "Mileto fue una antigua ciudad griega de la costa occidental de Anatolia, cerca de la desembocadura del río Menderes en la antigua Caria. Sus ruinas están situadas cerca de la actualmente habitada localidad de Balat."
+    }
+  },
+  "minneapolis": {
+    "title": "Minneapolis",
+    "url": "https://en.wikipedia.org/wiki/Minneapolis",
+    "extract": "Minneapolis is a city in Hennepin County, Minnesota, United States, and its county seat. With a population of 429,954 as of the 2020 census, it is the state's most populous city. Located in the state's center near the eastern border, it occupies both banks of the Upper Mississippi River and adjoins Saint Paul, the state capital of Minnesota. Minneapolis, Saint Paul, and the surrounding area are collectively known as the Twin Cities, a metropolitan area with 3.69 million residents. Minneapolis is built on an artesian aquifer on relatively flat terrain and is known for cold, snowy winters and hot, humid summers. Nicknamed the \"City of Lakes\", Minneapolis is abundant in water, with thirteen lakes, wetlands, the Mississippi River, creeks, and waterfalls. The city's public park system is connected by the Grand Rounds National Scenic Byway.",
+    "description": "City in Minnesota, United States",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Minneapolis_Skyline_looking_south.jpg/330px-Minneapolis_Skyline_looking_south.jpg",
+    "lat": 44.98194444,
+    "lon": -93.26916667,
+    "es": {
+      "title": "Minneapolis",
+      "url": "https://es.wikipedia.org/wiki/Minneapolis",
+      "extract": "Minneapolis o Mineápolis es la ciudad más poblada del estado estadounidense de Minnesota y la sede del condado de Hennepin. Con una población de 429 954 Desde 2020, es la 46.ª ciudad más poblada de Estados Unidos en 2019. Siete condados que abarcan Minneapolis y su vecino Saint Paul se conocen como las Ciudades Gemelas. En 2019, esos condados se encuentran entre los 16 que componen el área metropolitana de 3,6 millones de habitantes de Minneapolis–Saint Paul–Bloomington MN–WI, y de los 22 que componen el área estadística combinada de 4 millones de habitantes, la decimosexta área metropolitana más grande de Estados Unidos."
     }
   },
   "minsk": {

@@ -3137,6 +3137,21 @@
       }
     }
   },
+  "music-video": {
+    "label": "Music videos",
+    "color": "#ff5a1f",
+    "description": "Music videos and the channels, shows, platforms and music films built around them, from film jukeboxes to MTV, Vevo and YouTube.",
+    "categories": [
+      "Culture",
+      "Material culture"
+    ],
+    "translations": {
+      "es": {
+        "label": "Videoclips",
+        "description": "Los videoclips y los canales, programas, plataformas y películas musicales construidos en torno a ellos, desde las gramolas de película hasta MTV, Vevo y YouTube."
+      }
+    }
+  },
   "napoleon-bonaparte": {
     "label": "Napoleon Bonaparte",
     "color": "#4e342e",
