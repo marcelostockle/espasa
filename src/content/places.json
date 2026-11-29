@@ -1484,6 +1484,15 @@
       }
     }
   },
+  "cannes": {
+    "label": "Cannes",
+    "wikipedia": "Cannes",
+    "translations": {
+      "es": {
+        "label": "Cannes"
+      }
+    }
+  },
   "cap-francais": {
     "label": "Cap-Français",
     "wikipedia": "Cap-Haïtien",
@@ -3407,6 +3416,15 @@
     "translations": {
       "es": {
         "label": "Hispania"
+      }
+    }
+  },
+  "hollywood": {
+    "label": "Hollywood",
+    "wikipedia": "Hollywood, Los Angeles",
+    "translations": {
+      "es": {
+        "label": "Hollywood"
       }
     }
   },
@@ -6017,6 +6035,15 @@
     "translations": {
       "es": {
         "label": "Pitecusa (Isquia)"
+      }
+    }
+  },
+  "pittsburgh": {
+    "label": "Pittsburgh",
+    "wikipedia": "Pittsburgh",
+    "translations": {
+      "es": {
+        "label": "Pittsburgh"
       }
     }
   },
