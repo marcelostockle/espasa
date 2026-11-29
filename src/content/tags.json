@@ -3039,6 +3039,20 @@
       }
     }
   },
+  "michael-jackson": {
+    "label": "Michael Jackson",
+    "color": "#d9a521",
+    "description": "The American singer, dancer and songwriter Michael Jackson (1958-2009): his career, albums, performances and role in music video, television and the music business.",
+    "categories": [
+      "Figures"
+    ],
+    "translations": {
+      "es": {
+        "label": "Michael Jackson",
+        "description": "El cantante, bailarín y compositor estadounidense Michael Jackson (1958-2009): su carrera, discos, actuaciones y papel en el videoclip, la televisión y la industria musical."
+      }
+    }
+  },
   "mikhail-gorbachev": {
     "label": "Mikhail Gorbachev",
     "color": "#c07a52",

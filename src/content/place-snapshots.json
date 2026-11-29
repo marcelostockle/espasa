@@ -4346,6 +4346,20 @@
       "extract": "Ganghwa es una isla en el estuario del río Han, en la costa oeste de Corea del Sur. La isla de Ganghwa está separada de Gimpo, en el continente, por un estrecho canal, que es atravesado por dos puentes. El canal principal del río Han la separa de la isla de Gaeseong en Corea del Norte."
     }
   },
+  "gary-indiana": {
+    "title": "Gary, Indiana",
+    "url": "https://en.wikipedia.org/wiki/Gary%2C_Indiana",
+    "extract": "Gary is a city in Lake County, Indiana, United States. The population was 69,093 at the 2020 census, making it Indiana's eleventh-most populous city. The city has been historically dominated by major industrial activity and is home to U.S. Steel's Gary Works, the largest steel mill complex in North America. Gary is located in the Chicago metropolitan area along the southern shore of Lake Michigan about 25 miles (40 km) southeast of Chicago. The city is the western gateway to the Indiana Dunes National Park.",
+    "description": "City in Lake County, Indiana",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Gary%2C_Indiana_%282022%29.jpg/330px-Gary%2C_Indiana_%282022%29.jpg",
+    "lat": 41.59055556,
+    "lon": -87.34694444,
+    "es": {
+      "title": "Gary (Indiana)",
+      "url": "https://es.wikipedia.org/wiki/Gary_(Indiana)",
+      "extract": "Gary es una ciudad situada en el condado de Lake, en el estado de Indiana, Estados Unidos. Se localiza a aproximadamente 25 mi (40 km) al sureste del Chicago Loop, y forma parte del área metropolitana de Chicago."
+    }
+  },
   "gaugamela": {
     "title": "Battle of Gaugamela",
     "url": "https://en.wikipedia.org/wiki/Battle_of_Gaugamela",
