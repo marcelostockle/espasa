@@ -3965,6 +3965,21 @@
       }
     }
   },
+  "radio": {
+    "label": "Radio",
+    "color": "#2c7a7b",
+    "description": "Radio as a technology and a mass medium: the first broadcasting stations and public broadcasters, and how states, parties and leaders used the airwaves to inform, persuade and control.",
+    "categories": [
+      "Culture",
+      "Material culture"
+    ],
+    "translations": {
+      "es": {
+        "label": "Radio",
+        "description": "La radio como tecnología y como medio de masas: las primeras emisoras y los organismos públicos de radiodifusión, y cómo Estados, partidos y líderes usaron las ondas para informar, persuadir y controlar."
+      }
+    }
+  },
   "religion": {
     "label": "Religion",
     "color": "#8a5cd1",
