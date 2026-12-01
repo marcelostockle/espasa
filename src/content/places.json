@@ -1277,6 +1277,15 @@
       }
     }
   },
+  "bruges": {
+    "label": "Bruges",
+    "wikipedia": "Bruges",
+    "translations": {
+      "es": {
+        "label": "Brujas"
+      }
+    }
+  },
   "brussels": {
     "label": "Brussels",
     "wikipedia": "Brussels",
@@ -2417,6 +2426,15 @@
     "translations": {
       "es": {
         "label": "Down House"
+      }
+    }
+  },
+  "downing-street": {
+    "label": "10 Downing Street",
+    "wikipedia": "10 Downing Street",
+    "translations": {
+      "es": {
+        "label": "10 de Downing Street"
       }
     }
   },
@@ -4220,6 +4238,15 @@
       }
     }
   },
+  "lancaster-house": {
+    "label": "Lancaster House",
+    "wikipedia": "Lancaster House",
+    "translations": {
+      "es": {
+        "label": "Lancaster House"
+      }
+    }
+  },
   "larderello": {
     "label": "Larderello",
     "wikipedia": "Larderello",
@@ -4559,6 +4586,15 @@
     "translations": {
       "es": {
         "label": "Lyon"
+      }
+    }
+  },
+  "maastricht": {
+    "label": "Maastricht",
+    "wikipedia": "Maastricht",
+    "translations": {
+      "es": {
+        "label": "Maastricht"
       }
     }
   },
@@ -5558,6 +5594,15 @@
     "translations": {
       "es": {
         "label": "Northampton (Massachusetts)"
+      }
+    }
+  },
+  "northern-ireland": {
+    "label": "Northern Ireland",
+    "wikipedia": "Northern Ireland",
+    "translations": {
+      "es": {
+        "label": "Irlanda del Norte"
       }
     }
   },

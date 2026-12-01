@@ -1917,6 +1917,20 @@
     "lat": 56.3,
     "lon": 16
   },
+  "bruges": {
+    "title": "Bruges",
+    "url": "https://en.wikipedia.org/wiki/Bruges",
+    "extract": "Bruges is the capital and largest city of the province of West Flanders, in the Flemish Region of Belgium. It is located in the northwest of the country, and is the sixth most populous city in Belgium. The predominant language is Dutch.",
+    "description": "Capital of West Flanders province, Belgium",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Br%C3%BCgge_Blick_vom_Belfried_4.jpg/330px-Br%C3%BCgge_Blick_vom_Belfried_4.jpg",
+    "lat": 51.20888889,
+    "lon": 3.22416667,
+    "es": {
+      "title": "Brujas",
+      "url": "https://es.wikipedia.org/wiki/Brujas",
+      "extract": "Brujas es una ciudad belga flamenca de habla neerlandesa. Es la capital de la provincia de Flandes Occidental. Situada en el extremo noroeste de Bélgica a 90 km de la capital, Bruselas, cuenta en su núcleo urbano con una población de 119.869 habitantes (2024). El puerto de la ciudad se encuentra en Zeebrugge."
+    }
+  },
   "brussels": {
     "title": "Brussels",
     "url": "https://en.wikipedia.org/wiki/Brussels",
@@ -3671,6 +3685,20 @@
       "title": "Down House",
       "url": "https://es.wikipedia.org/wiki/Down_House",
       "extract": "Down House fue la casa del naturalista inglés Charles Darwin y su familia. Está ubicada en Downe, municipio situado en el distrito londinense de Bromley a 22,9 kilómetros al sureste de Charing Cross. Fue en esta casa y en sus jardines donde Darwin trabajó sus teorías acerca de la evolución a través del mecanismo de la selección natural. Actualmente es un museo dependiente del English Heritage."
+    }
+  },
+  "downing-street": {
+    "title": "10 Downing Street",
+    "url": "https://en.wikipedia.org/wiki/10_Downing_Street",
+    "extract": "10 Downing Street in London is the official residence and office of the prime minister of the United Kingdom, as the first lord of the treasury. Colloquially known as Number 10, the building is located in Downing Street, off Whitehall in the City of Westminster.",
+    "description": "Residence and office of the UK prime minister",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/10_Downing_Street._MOD_45155532.jpg/330px-10_Downing_Street._MOD_45155532.jpg",
+    "lat": 51.5033,
+    "lon": -0.1275,
+    "es": {
+      "title": "10 de Downing Street",
+      "url": "https://es.wikipedia.org/wiki/10_de_Downing_Street",
+      "extract": "El número 10 de Downing Street es la residencia oficial y oficina de trabajo del primer lord del Tesoro y del primer ministro del Reino Unido. La sede del Gobierno de Su Majestad está situada en Downing Street, en la Ciudad de Westminster en Londres, Inglaterra. En el edificio, entre otros altos cargos, también reside el Ratonero Jefe de la Oficina del Gabinete del Reino Unido."
     }
   },
   "dresden": {
@@ -6392,6 +6420,20 @@
       "extract": "Lakehurst es un borough ubicado en el condado de Ocean en el estado estadounidense de Nueva Jersey. En el año 2010 tenía una población de 2654 habitantes y una densidad poblacional de 1020 personas por km²."
     }
   },
+  "lancaster-house": {
+    "title": "Lancaster House",
+    "url": "https://en.wikipedia.org/wiki/Lancaster_House",
+    "extract": "Lancaster House is a mansion on The Mall in the St James's district in the City of Westminster. Adjacent to Green Park, it is next to Clarence House and St James's Palace, as much of the site was once part of the palace grounds.",
+    "description": "Mansion in St James's, London",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Lancaster_House_%285880536589%29.jpg/330px-Lancaster_House_%285880536589%29.jpg",
+    "lat": 51.50388889,
+    "lon": -0.13916667,
+    "es": {
+      "title": "Lancaster House",
+      "url": "https://es.wikipedia.org/wiki/Lancaster_House",
+      "extract": "Lancaster House es una mansión situada en el distrito de St. James, en el West End de Londres. Se ubica muy cerca del Palacio de St. James, la mayor parte de la mansión formó parte del complejo del palacio. Es un edificio con protección de Grado I. Actualmente se encuentra bajo administración del Ministerio de Exteriores y de la Oficina de la Commonwealth."
+    }
+  },
   "larderello": {
     "title": "Larderello",
     "url": "https://en.wikipedia.org/wiki/Larderello",
@@ -6914,6 +6956,20 @@
       "title": "Lyon",
       "url": "https://es.wikipedia.org/wiki/Lyon",
       "extract": "Lyon o Lion, históricamente conocida como León de Francia, es una ciudad ubicada en el sureste de Francia, en la confluencia de los ríos Ródano y Saona. Sede del concejo de la metrópoli de Lyon, es la capital del Distrito de Lyon, ubicado en el departamento del Ródano, en la región de Auvernia-Ródano-Alpes."
+    }
+  },
+  "maastricht": {
+    "title": "Maastricht",
+    "url": "https://en.wikipedia.org/wiki/Maastricht",
+    "extract": "Maastricht is a city and a municipality in the southeastern Netherlands. It is the capital and largest city of the province of Limburg. Maastricht is located on both sides of the Meuse, at the point where the river is joined by the Jeker. Mount Saint Peter (Sint-Pietersberg) is largely situated within the city's municipal borders. Maastricht is adjacent to the border with Belgium and is part of the Meuse-Rhine Euroregion, an international metropolis with a population of about 3.9 million, which includes the nearby German and Belgian cities of Aachen, Liège, and Hasselt.",
+    "description": "City and municipality in Limburg, Netherlands",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Maastricht_sunset.jpg/330px-Maastricht_sunset.jpg",
+    "lat": 50.85,
+    "lon": 5.68333333,
+    "es": {
+      "title": "Maastricht",
+      "url": "https://es.wikipedia.org/wiki/Maastricht",
+      "extract": "Maastricht es la capital de la provincia de Limburgo, en los Países Bajos. La ciudad está situada en ambas orillas del río Mosa, en el extremo sur del país, entre Bélgica y Alemania. Forma parte de la Eurorregión Mosa-Rin junto con la ciudad alemana de Aquisgrán y la ciudad belga de Lieja, que conjuntamente sobrepasan los 2 millones de habitantes."
     }
   },
   "machaerus": {
@@ -8437,6 +8493,20 @@
       "title": "Northampton (Massachusetts)",
       "url": "https://es.wikipedia.org/wiki/Northampton_(Massachusetts)",
       "extract": "Northampton es una ciudad ubicada en el condado de Hampshire en el estado estadounidense de Massachusetts. En el censo de 2010 tenía una población de 28.549 habitantes y una densidad poblacional de 308,31 personas por km². Se encuentra a orillas del río Connecticut."
+    }
+  },
+  "northern-ireland": {
+    "title": "Northern Ireland",
+    "url": "https://en.wikipedia.org/wiki/Northern_Ireland",
+    "extract": "Northern Ireland is a part of the United Kingdom in the north-east of the island of Ireland. It has been variously described as a country, province or region. Northern Ireland shares an open border to the south and west with the Republic of Ireland. At the 2021 census, its population was 1,903,175, making up around 3% of the UK's population and 27% of the population on the island of Ireland. The Northern Ireland Assembly, established by the Northern Ireland Act 1998, holds responsibility for a range of devolved policy matters, while other areas are reserved for the UK Government. The government of Northern Ireland cooperates with the government of Ireland in several areas under the terms of the Good Friday Agreement. The Republic of Ireland also has a consultative role on non-devolved governmental matters through the British–Irish Intergovernmental Conference.",
+    "description": "Part of the United Kingdom",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Northern_Ireland_in_the_UK_and_Europe.svg/330px-Northern_Ireland_in_the_UK_and_Europe.svg.png",
+    "lat": 54.61,
+    "lon": -6.62,
+    "es": {
+      "title": "Irlanda del Norte",
+      "url": "https://es.wikipedia.org/wiki/Irlanda_del_Norte",
+      "extract": "Irlanda del Norte es una de las cuatro naciones constitutivas del Reino Unido, situada en el noreste de la isla de Irlanda. Limita al sur y oeste con la República de Irlanda, al norte con el canal del Norte y al este con el mar de Irlanda, que la separa de la isla de Gran Bretaña."
     }
   },
   "northwest-territory": {

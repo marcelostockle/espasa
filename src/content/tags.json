@@ -617,6 +617,20 @@
       }
     }
   },
+  "brexit": {
+    "label": "Brexit",
+    "color": "#0e7c86",
+    "description": "The United Kingdom's relationship with the European Communities and Union, from its first application to join to its withdrawal in 2020 and the arrangements since.",
+    "categories": [
+      "Society"
+    ],
+    "translations": {
+      "es": {
+        "label": "Brexit",
+        "description": "La relación del Reino Unido con las Comunidades Europeas y la Unión Europea, desde su primera solicitud de ingreso hasta su salida en 2020 y los acuerdos posteriores."
+      }
+    }
+  },
   "british-mandate-palestine": {
     "label": "Mandatory Palestine",
     "color": "#a08a5e",
