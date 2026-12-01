@@ -3653,6 +3653,15 @@
       }
     }
   },
+  "iwo-jima": {
+    "label": "Iwo Jima",
+    "wikipedia": "Iwo Jima",
+    "translations": {
+      "es": {
+        "label": "Iwo Jima"
+      }
+    }
+  },
   "jabalia": {
     "label": "Jabalia",
     "wikipedia": "Jabalia",
@@ -4181,6 +4190,15 @@
     "translations": {
       "es": {
         "label": "La Scala de Milán"
+      }
+    }
+  },
+  "lacock": {
+    "label": "Lacock",
+    "wikipedia": "Lacock",
+    "translations": {
+      "es": {
+        "label": "Lacock"
       }
     }
   },
@@ -6839,6 +6857,15 @@
       }
     }
   },
+  "saint-loup-de-varennes": {
+    "label": "Saint-Loup-de-Varennes",
+    "wikipedia": "Saint-Loup-de-Varennes",
+    "translations": {
+      "es": {
+        "label": "Saint-Loup-de-Varennes"
+      }
+    }
+  },
   "saint-petersburg": {
     "label": "Saint Petersburg",
     "wikipedia": "Saint Petersburg",
@@ -8180,6 +8207,15 @@
       }
     }
   },
+  "trang-bang": {
+    "label": "Trảng Bàng",
+    "wikipedia": "Trảng Bàng",
+    "translations": {
+      "es": {
+        "label": "Trảng Bàng"
+      }
+    }
+  },
   "transkei": {
     "label": "Transkei",
     "wikipedia": "Transkei",
@@ -8816,6 +8852,15 @@
     "translations": {
       "es": {
         "label": "Abadía de Westminster"
+      }
+    }
+  },
+  "wetzlar": {
+    "label": "Wetzlar",
+    "wikipedia": "Wetzlar",
+    "translations": {
+      "es": {
+        "label": "Wetzlar"
       }
     }
   },

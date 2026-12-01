@@ -5524,6 +5524,20 @@
       "extract": "Italia, oficialmente la República Italiana, es un país soberano ubicado en Europa meridional, y uno de los \nveintisiete Estados miembros de la Unión Europea. Está constituido en una república parlamentaria compuesta por veinte regiones, integradas a su vez por ciento diez provincias. Su capital y ciudad más poblada es Roma. Aunque casi todo su territorio se encuentra en el continente europeo, Italia es un país transcontinental: pues a él pertenecen algunas pequeñas islas africanas, próximas a la costa de Túnez."
     }
   },
+  "iwo-jima": {
+    "title": "Iwo Jima",
+    "url": "https://en.wikipedia.org/wiki/Iwo_Jima",
+    "extract": "Iwo Jima , officially named Iwo Tō , is one of the Japanese Volcano Islands, which lie south of the Bonin Islands and together with them make up the Ogasawara Archipelago. Together with the Izu Islands, they make up Japan's Nanpō Islands. Although 1,200 km (750 mi) south of Tokyo on Honshu, Iwo Jima is administered as part of the Ogasawara Subprefecture of the Tokyo Metropolitan Government.",
+    "description": "One of the Japanese Volcano Islands",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Ioto_Island_Aerial_photograph.2016.jpg/330px-Ioto_Island_Aerial_photograph.2016.jpg",
+    "lat": 24.78027778,
+    "lon": 141.32444444,
+    "es": {
+      "title": "Iōtō",
+      "url": "https://es.wikipedia.org/wiki/I%C5%8Dt%C5%8D",
+      "extract": "Iōtō  o Iōjima o Iwo Tō es una isla japonesa de origen volcánico que forma parte de las islas Vulcano, localizada a aproximadamente 1200 km al sur de Tokio. Administrativamente forma parte de la subprefectura de Ogasawara en Tokio."
+    }
+  },
   "jabalia": {
     "title": "Jabalia",
     "url": "https://en.wikipedia.org/wiki/Jabalia",
@@ -6334,6 +6348,20 @@
       "title": "Teatro de La Scala",
       "url": "https://es.wikipedia.org/wiki/Teatro_de_La_Scala",
       "extract": "La Scala, abreviatura del nombre oficial italiano, Teatro alla Scala es un famoso teatro de ópera de Milán, Italia. El teatro fue inaugurado el 3 de agosto de 1778 y originalmente se conocía como Nuovo Regio Ducale Teatro alla Scala. La primera representación que se estrenó en el teatro fue la ópera Europa riconosciuta de Antonio Salieri."
+    }
+  },
+  "lacock": {
+    "title": "Lacock",
+    "url": "https://en.wikipedia.org/wiki/Lacock",
+    "extract": "Lacock is a village and civil parish in the county of Wiltshire, England, about 3 miles (5 km) south of the town of Chippenham, and about 3.7 miles (6.0 km) outside the Cotswolds area. The village is owned almost in its entirety by the National Trust and attracts many visitors by virtue of its unspoiled appearance.",
+    "description": "Village in Wiltshire, England",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Lacock_UK-High_Street.jpeg/330px-Lacock_UK-High_Street.jpeg",
+    "lat": 51.415,
+    "lon": -2.123,
+    "es": {
+      "title": "Lacock",
+      "url": "https://es.wikipedia.org/wiki/Lacock",
+      "extract": "Lacock es una villa en el condado rural de Wiltshire, Inglaterra, a 5 km del pueblo de Chippenham. Su valor histórico y buen estado de conservación atraen muchos visitantes."
     }
   },
   "lagos-portugal": {
@@ -10372,6 +10400,20 @@
       "extract": "Saint-Julien-en-Genevois es una comuna francesa situada en el departamento de Alta Saboya, de la región de Auvernia-Ródano-Alpes. Es la subprefectura de su distrito y el bureau centralisateur de su cantón. Pertenece al Gran Ginebra."
     }
   },
+  "saint-loup-de-varennes": {
+    "title": "Saint-Loup-de-Varennes",
+    "url": "https://en.wikipedia.org/wiki/Saint-Loup-de-Varennes",
+    "extract": "Saint-Loup-de-Varennes is a commune in the Saône-et-Loire department in the region of Bourgogne-Franche-Comté in eastern France.",
+    "description": "Commune in Bourgogne-Franche-Comté, France",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Saint_Loup_de_Varennes.JPG/330px-Saint_Loup_de_Varennes.JPG",
+    "lat": 46.7286,
+    "lon": 4.8614,
+    "es": {
+      "title": "Saint-Loup-de-Varennes",
+      "url": "https://es.wikipedia.org/wiki/Saint-Loup-de-Varennes",
+      "extract": " Saint-Loup-de-Varennes  es una población y comuna francesa, en la región de Borgoña, departamento de Saona y Loira, en el distrito de Chalon-sur-Saône y cantón de Chalon-sur-Saône-Sur."
+    }
+  },
   "saint-petersburg": {
     "title": "Saint Petersburg",
     "url": "https://en.wikipedia.org/wiki/Saint_Petersburg",
@@ -12406,6 +12448,15 @@
       "extract": "El Sendero de Lágrimas fue una serie de desplazamientos forzados de aproximadamente 100 000 indígenas de las denominadas Cinco Tribus Civilizadas entre 1830 y 1850 por parte del gobierno de Estados Unidos. Esta limpieza étnica, que formaba parte de la expulsión de los nativos, fue gradual y se produjo durante un periodo de casi dos décadas. Los miembros de las naciones cherokee, muscogee (creek), seminola, chickasaw y choctaw fueron expulsados por la fuerza desde sus tierras ancestrales en el sureste de Estados Unidos a zonas al oeste del río Misisipi que habían sido designadas Territorio Indio por el gobierno de Estados Unidos. Los traslados forzosos fueron llevados a cabo por las autoridades gubernamentales tras la aprobación de la Ley de Traslado Forzoso de los Indios en 1830. El traslado de los cherokees en 1838 fue provocado por el descubrimiento de oro cerca de Dahlonega (Georgia) en 1828, lo que dio lugar a la fiebre del oro de Georgia."
     }
   },
+  "trang-bang": {
+    "title": "Trảng Bàng",
+    "url": "https://en.wikipedia.org/wiki/Tr%E1%BA%A3ng_B%C3%A0ng",
+    "extract": "Trảng Bàng is a ward in Tây Ninh province, Vietnam.",
+    "description": "Ward in Tây Ninh, Vietnam",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Trang_Bang%2C_Tay_Ninh.jpg/330px-Trang_Bang%2C_Tay_Ninh.jpg",
+    "lat": 11.02972865,
+    "lon": 106.35885022
+  },
   "transkei": {
     "title": "Transkei",
     "url": "https://en.wikipedia.org/wiki/Transkei",
@@ -13359,6 +13410,20 @@
       "title": "Abadía de Westminster",
       "url": "https://es.wikipedia.org/wiki/Abad%C3%ADa_de_Westminster",
       "extract": "La abadía de Westminster, formalmente colegiata de San Pedro en Westminster, es una gran iglesia abacial de estilo predominantemente gótico situada en la Ciudad de Westminster de Londres, justo al oeste del Palacio de Westminster. Es uno de los edificios religiosos más significativos del Reino Unido y el lugar de sepultura de numerosos monarcas ingleses y, posteriormente, británicos. Desde la coronación de Guillermo el Conquistador en 1066, las coronaciones de todos los monarcas ingleses y británicos se han realizado en la abadía de Westminster. Desde 1100, se han celebrado dieciséis bodas reales en la abadía."
+    }
+  },
+  "wetzlar": {
+    "title": "Wetzlar",
+    "url": "https://en.wikipedia.org/wiki/Wetzlar",
+    "extract": "Wetzlar is a city in the state of Hesse, Germany. It is the twelfth largest city in Hesse with currently 55,371 inhabitants at the beginning of 2019. As an important cultural, industrial and commercial centre, the university town is one of the ten regional centres in the state of Hesse.\nA former free imperial city, it gained much of its fame as the seat of the Imperial Supreme Court (Reichskammergericht) of the Holy Roman Empire. Located 51 kilometres north of Frankfurt, at 8° 30′ E, 50° 34′ N, Wetzlar straddles the river Lahn and is on the German Timber-Frame Road, which passes mile upon mile of half-timbered houses. Historically, the city has acted as the hub of the Lahn-Dill-Kreis on the north edge of the Taunus. Tourists know the city for its ancient town and its medieval Catholic/Protestant shared cathedral of St. Mary. Notable architectural features include the Eisenmarkt and the steep gradients and tightly packed street layout of a medieval town. The building of the sandstone cathedral commenced in the 12th century in Romanesque style. In the later Middle Ages the construction continued under a master plan in Gothic style. The church was never finished—one steeple still remains uncompleted. The cathedral suffered heavy damage in the Second World War from aerial bombing, but restoration took place in the 1950s. On the outskirts of town along the river stand the ruins of several stone towers.",
+    "description": "City in Hesse, Germany",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Wetzlarskyline.jpg/330px-Wetzlarskyline.jpg",
+    "lat": 50.56666667,
+    "lon": 8.5,
+    "es": {
+      "title": "Wetzlar",
+      "url": "https://es.wikipedia.org/wiki/Wetzlar",
+      "extract": "Wetzlar es una ciudad del estado federado de Hesse y capital del distrito del Lahn-Dill. Localizada a orillas del río Lahn, en 2019 tenía aproximadamente 53 000 habitantes."
     }
   },
   "wielun": {

@@ -3651,6 +3651,21 @@
       }
     }
   },
+  "photography": {
+    "label": "Photography",
+    "color": "#8a6d3b",
+    "description": "The invention and spread of photography, its processes, cameras and film, and its uses in art, news, war and everyday life, from early experiments to digital images.",
+    "categories": [
+      "Culture",
+      "Material culture"
+    ],
+    "translations": {
+      "es": {
+        "label": "Fotografía",
+        "description": "La invención y la difusión de la fotografía, sus procedimientos, cámaras y película, y sus usos en el arte, la prensa, la guerra y la vida cotidiana, desde los primeros experimentos hasta la imagen digital."
+      }
+    }
+  },
   "plastics": {
     "label": "Polymers and plastics",
     "color": "#17a2b8",
