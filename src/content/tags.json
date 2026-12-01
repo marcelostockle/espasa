@@ -3852,6 +3852,21 @@
       }
     }
   },
+  "propaganda": {
+    "label": "Propaganda",
+    "color": "#a63d40",
+    "description": "Organized efforts by states, churches, parties and movements to shape mass opinion through media, institutions and campaigns, and the control of printing, press and broadcasting that accompanies them.",
+    "categories": [
+      "Society",
+      "Culture"
+    ],
+    "translations": {
+      "es": {
+        "label": "Propaganda",
+        "description": "Esfuerzos organizados de Estados, iglesias, partidos y movimientos para moldear la opinión de las masas mediante medios, instituciones y campañas, y el control de la imprenta, la prensa y la radiodifusión que los acompaña."
+      }
+    }
+  },
   "protestant-reformation": {
     "label": "Protestant Reformation",
     "color": "#afb42b",

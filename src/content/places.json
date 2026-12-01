@@ -3878,6 +3878,15 @@
       }
     }
   },
+  "karlovy-vary": {
+    "label": "Karlovy Vary",
+    "wikipedia": "Karlovy Vary",
+    "translations": {
+      "es": {
+        "label": "Karlovy Vary (Karlsbad)"
+      }
+    }
+  },
   "karlsruhe": {
     "label": "Karlsruhe",
     "wikipedia": "Karlsruhe",

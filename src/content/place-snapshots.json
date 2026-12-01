@@ -5868,6 +5868,20 @@
       "extract": "Kerbala es una ciudad de Irak, capital de la provincia de Al Kerbala."
     }
   },
+  "karlovy-vary": {
+    "title": "Karlovy Vary",
+    "url": "https://en.wikipedia.org/wiki/Karlovy_Vary",
+    "extract": "Karlovy Vary is a spa city in the Karlovy Vary Region of the Czech Republic. It has about 49,000 inhabitants. It is located at the confluence of the Ohře and Teplá rivers.",
+    "description": "Statutory city in the Czech Republic",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Karlovy_Vary_Czech.jpg/330px-Karlovy_Vary_Czech.jpg",
+    "lat": 50.23055556,
+    "lon": 12.8725,
+    "es": {
+      "title": "Karlovy Vary",
+      "url": "https://es.wikipedia.org/wiki/Karlovy_Vary",
+      "extract": "Karlovy Vary es una ciudad situada en el distrito homónimo, en la República Checa. Tiene una población estimada, a inicios de 2023, de 49 043 habitantes."
+    }
+  },
   "karlsruhe": {
     "title": "Karlsruhe",
     "url": "https://en.wikipedia.org/wiki/Karlsruhe",
