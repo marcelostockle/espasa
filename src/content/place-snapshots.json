@@ -4577,6 +4577,20 @@
       "extract": "Glasgow, oficialmente City of Glasgow, es una ciudad y un concejo de Escocia, en el Reino Unido. Es la mayor ciudad de Escocia y la tercera del Reino Unido, después de Londres y Birmingham, y es el consejo más poblado y la décima área metropolitana más poblada del Reino Unido en su conurbación Gran Glasgow, tras el Gran Londres. Está situada a las orillas del río Clyde en las Tierras Bajas de Escocia. La gente de Glasgow es conocida como Glaswegians. Asimismo, Glaswegian es el nombre con que se conoce al dialecto local escocés."
     }
   },
+  "gliwice": {
+    "title": "Gliwice",
+    "url": "https://en.wikipedia.org/wiki/Gliwice",
+    "extract": "Gliwice is a city in Upper Silesia, in southern Poland. The city is located in the Silesian Highlands, on the Kłodnica river.",
+    "description": "City in Silesian Voivodeship, Poland",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Ratusz_gliwicki_01.JPG/330px-Ratusz_gliwicki_01.JPG",
+    "lat": 50.29416667,
+    "lon": 18.66583333,
+    "es": {
+      "title": "Gliwice",
+      "url": "https://es.wikipedia.org/wiki/Gliwice",
+      "extract": "Gliwice es una importante ciudad del voivodato de Silesia, en la República de Polonia. Se asienta en las orillas del río Kłodnica, a unos 20 km al oeste de Katowice. En 2004 contaba con 200 361 habitantes."
+    }
+  },
   "goa": {
     "title": "Old Goa",
     "url": "https://en.wikipedia.org/wiki/Old_Goa",
@@ -12134,6 +12148,20 @@
       "title": "México-Tenochtitlan",
       "url": "https://es.wikipedia.org/wiki/M%C3%A9xico-Tenochtitlan",
       "extract": "Tenochtitlan, también conocida como México-Tenochtitlan (), fue el altépetl (ciudad-estado) de la civilización mexica y capital de la Triple Alianza,de la que formaba parte junto a Tetzcuco y Tlacopan. Durante la conquista española fue destruida y se fundó sobre sus restos la Ciudad de México, que fue la capital del Virreinato de la Nueva España y luego la capital de los Estados Unidos Mexicanos."
+    }
+  },
+  "terezin": {
+    "title": "Terezín",
+    "url": "https://en.wikipedia.org/wiki/Terez%C3%ADn",
+    "extract": "Terezín is a town in Litoměřice District in the Ústí nad Labem Region of the Czech Republic. It has about 2,900 inhabitants. The town is located on the Ohře River, in the Lower Ohře Table.",
+    "description": "Town in Ústí nad Labem, Czech Republic",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Terez%C3%ADn_-_n%C3%A1m%C4%9Bst%C3%AD_%C4%8CSA%2C_pohled_od_SZ%2C_obr01.jpg/330px-Terez%C3%ADn_-_n%C3%A1m%C4%9Bst%C3%AD_%C4%8CSA%2C_pohled_od_SZ%2C_obr01.jpg",
+    "lat": 50.51111111,
+    "lon": 14.15055556,
+    "es": {
+      "title": "Terezín",
+      "url": "https://es.wikipedia.org/wiki/Terez%C3%ADn",
+      "extract": "Terezín es una población de la República Checa, especialmente conocida por el campo de concentración instalado allí durante la Segunda Guerra Mundial, que llevaba como nombre alemán el de Campo de concentración de Theresienstadt. Su nombre se debe a la emperatriz María Teresa de Austria."
     }
   },
   "tetuan": {

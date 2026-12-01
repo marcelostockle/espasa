@@ -3014,6 +3014,15 @@
       }
     }
   },
+  "gliwice": {
+    "label": "Gliwice",
+    "wikipedia": "Gliwice",
+    "translations": {
+      "es": {
+        "label": "Gliwice (Gleiwitz)"
+      }
+    }
+  },
   "goa": {
     "label": "Goa",
     "wikipedia": "Old Goa",
@@ -7997,6 +8006,15 @@
     "translations": {
       "es": {
         "label": "México-Tenochtitlan"
+      }
+    }
+  },
+  "terezin": {
+    "label": "Terezín",
+    "wikipedia": "Terezín",
+    "translations": {
+      "es": {
+        "label": "Terezín (Theresienstadt)"
       }
     }
   },
