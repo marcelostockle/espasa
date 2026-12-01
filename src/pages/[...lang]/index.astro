@@ -17,7 +17,7 @@ const [entries, tags, buckets, featured] = await Promise.all([
   getSortedEntries(),
   getTags(locale),
   getEraBuckets(),
-  getCollection('featured'),
+  getCollection('featured').then((all) => all.sort((a, b) => a.data.order - b.data.order)),
 ]);
 
 const counts = new Map<string, number>();

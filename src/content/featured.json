@@ -1,18 +1,18 @@
 [
   {
-    "id": "science-and-religion",
-    "title": "Science and religion, 1500–1700",
-    "description": "The Reformation and the Scientific Revolution unfold side by side.",
+    "id": "scifi-and-technology",
+    "title": "Technology and science fiction",
+    "description": "How technological advances inspired dreams and fears of the future.",
     "tags": [
-      "science",
-      "religion"
+      "technology",
+      "science-fiction"
     ],
-    "from": 1500,
-    "to": 1700,
+    "from": 1800,
+    "to": 1970,
     "translations": {
       "es": {
-        "title": "Ciencia y religión, 1500–1700",
-        "description": "La Reforma y la Revolución científica se desarrollan una junto a otra."
+        "title": "Tecnología y ciencia ficción",
+        "description": "Avances tecnológicos inspiran sueños y terrores del futuro."
       }
     }
   },
@@ -35,17 +35,18 @@
     }
   },
   {
-    "id": "power-and-discovery",
-    "title": "Politics and exploration",
-    "description": "Empires reach outward, and the world rearranges around them.",
+    "id": "imperial-japan-and-china",
+    "title": "Imperial Japan and revolution in China",
+    "description": "A perfect storm of revolution and expansionism set the stage for WWII in Asia and, ultimately, the division of China.",
     "tags": [
-      "politics",
-      "exploration"
+      "japanese-empire",
+      "republic-of-china",
+      "chinese-communist-party"
     ],
     "translations": {
       "es": {
-        "title": "Política y exploración",
-        "description": "Los imperios se proyectan hacia fuera y el mundo se reordena a su alrededor."
+        "title": "El imperio japonés y la revolución en China",
+        "description": "La inoportuna coincidencia de revolución y expansionismo contribuyeron a consolidar el rol de Asia en la segunda guerra mundial, y luego, a la división en China."
       }
     }
   }

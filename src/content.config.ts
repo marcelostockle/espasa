@@ -31,9 +31,13 @@ const eras = defineCollection({
 
 // Hand-picked starting points for the compare view.
 const featured = defineCollection({
-  loader: file('src/content/featured.json'),
+  // getCollection() doesn't guarantee file order, so stamp each item with its position.
+  loader: file('src/content/featured.json', {
+    parser: (text) => JSON.parse(text).map((item: object, order: number) => ({ ...item, order })),
+  }),
   schema: featuredFields.extend({
     tags: z.array(reference('tags')).min(2),
+    order: z.number().int(),
   }),
 });
 
