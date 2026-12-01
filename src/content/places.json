@@ -2366,6 +2366,15 @@
       }
     }
   },
+  "doha": {
+    "label": "Doha",
+    "wikipedia": "Doha",
+    "translations": {
+      "es": {
+        "label": "Doha"
+      }
+    }
+  },
   "dole-jura": {
     "label": "Dole, Jura",
     "wikipedia": "Dole, Jura",
@@ -4019,6 +4028,15 @@
     "translations": {
       "es": {
         "label": "Jorasán"
+      }
+    }
+  },
+  "kigali": {
+    "label": "Kigali",
+    "wikipedia": "Kigali",
+    "translations": {
+      "es": {
+        "label": "Kigali"
       }
     }
   },

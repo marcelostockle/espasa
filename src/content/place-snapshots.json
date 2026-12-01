@@ -3591,6 +3591,20 @@
       "extract": "Dnipró, también conocida por la denominación de Dnipropetrovsk, es la cuarta ciudad más poblada de Ucrania, con aproximadamente 980 948 habitantes. Está situada en la parte central de Ucrania, a 391 km al sureste de la capital ucraniana, Kiev, junto al río Dniéper, que le da nombre. Dnipró es el centro administrativo de la región de la óblast de Dnipropetrovsk."
     }
   },
+  "doha": {
+    "title": "Doha",
+    "url": "https://en.wikipedia.org/wiki/Doha",
+    "extract": "Doha is the capital and largest city, and main financial hub of Qatar. Located on the Persian Gulf coast in the east of the country, north of Al Wakrah and south of Al Khor and Lusail, it is home to most of the country's population. It is also Qatar's fastest growing city and over 80% of the nation's population live in Doha or its surrounding suburbs, which are known collectively as the Doha Metropolitan Area.",
+    "description": "Capital and largest city of Qatar",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/The_Pearl_Marina_in_Nov_2013.jpg/330px-The_Pearl_Marina_in_Nov_2013.jpg",
+    "lat": 25.28666667,
+    "lon": 51.53333333,
+    "es": {
+      "title": "Doha",
+      "url": "https://es.wikipedia.org/wiki/Doha",
+      "extract": "Doha es la capital de Catar, país situado en una pequeña península en el golfo Pérsico. Su población estimada es de 1 903 447 habitantes (2012) y las principales actividades económicas son la industria del gas y el petróleo. Cerca de Doha se encuentra la Ciudad de la Educación, zona dedicada a la investigación y la educación."
+    }
+  },
   "dole-jura": {
     "title": "Dole, Jura",
     "url": "https://en.wikipedia.org/wiki/Dole%2C_Jura",
@@ -6085,6 +6099,20 @@
       "title": "Gran Jorasán",
       "url": "https://es.wikipedia.org/wiki/Gran_Joras%C3%A1n",
       "extract": "El Gran Jorasán, Antiguo Jorasán o Jorasán es una región histórica de Persia. Englobaba partes del actual Irán, Afganistán, Tayikistán, Turkmenistán y Uzbekistán."
+    }
+  },
+  "kigali": {
+    "title": "Kigali",
+    "url": "https://en.wikipedia.org/wiki/Kigali",
+    "extract": "Kigali, officially the City of Kigali and also known as Kigali City, is the capital, largest city, and a province-level administrative unit of Rwanda. It is located near the country's geographic centre, in a landscape of rolling hills marked by valleys and ridges connected by steep slopes. As Rwanda's primary city, Kigali is a relatively young urban centre. Founded in 1907 as a German administrative outpost, it served as a minor administrative centre until it became the national capital at independence in 1962, shifting the main administrative focus away from Huye.",
+    "description": "Capital and largest city of Rwanda",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/High_Angle_View_Of_Kigali_City_Street_on_November_29%2C_2018._Emmanuel_Kwizera.jpg/330px-High_Angle_View_Of_Kigali_City_Street_on_November_29%2C_2018._Emmanuel_Kwizera.jpg",
+    "lat": -1.9525,
+    "lon": 30.115,
+    "es": {
+      "title": "Kigali",
+      "url": "https://es.wikipedia.org/wiki/Kigali",
+      "extract": "Kigali es la capital de Ruanda y también su ciudad más poblada. Se encuentra situada en el centro geográfico del país y pertenece a la provincia homónima."
     }
   },
   "kingston-jamaica": {
