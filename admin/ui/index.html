@@ -20,6 +20,10 @@
   section[hidden] { display:none; }
   .split { display:grid; grid-template-columns:minmax(16rem,22rem) 1fr; gap:1.25rem; align-items:start; }
   @media (max-width:50rem) { .split { grid-template-columns:1fr; } }
+  .import-cols { display:grid; grid-template-columns:1fr 1fr; gap:1.25rem; align-items:start; }
+  .import-cols #i-text { min-height:min(60vh,32rem); }
+  .import-cols #i-result { position:sticky; top:1rem; max-height:calc(100vh - 2rem); overflow:auto; }
+  @media (max-width:60rem) { .import-cols { grid-template-columns:1fr; } .import-cols #i-result { position:static; max-height:none; } }
   .panel { background:var(--card); border:1px solid var(--line); border-radius:.6rem; padding:1rem; }
   .toolbar { display:flex; gap:.5rem; margin-bottom:.75rem; flex-wrap:wrap; }
   input, select, textarea, button { font:inherit; color:inherit; }
@@ -111,9 +115,10 @@
   </section>
 
   <section id="import" hidden>
+    <div class="import-cols">
     <div class="panel">
       <p class="muted">Paste JSON shaped like <code>{ "tags": {…}, "entries": […] }</code>, or a retag draft like <code>{ "add": { "tag-id": ["entry-id", …] } }</code>, or a places draft like <code>{ "places": {…}, "link": { "place-id": ["entry-id", …] } }</code>, or load a file. Always try a dry run first; nothing is written if any item is invalid.</p>
-      <textarea id="i-text" style="min-height:16rem" spellcheck="false"></textarea>
+      <textarea id="i-text" spellcheck="false"></textarea>
       <div class="row" style="margin-top:.75rem">
         <div style="flex:0 0 auto"><input type="file" id="i-file" accept=".json,application/json" /></div>
         <div style="flex:0 0 12rem">
@@ -129,7 +134,8 @@
           <button class="btn primary" id="i-go">Import</button>
         </div>
       </div>
-      <div id="i-result"></div>
+    </div>
+    <div id="i-result"></div>
     </div>
   </section>
 </main>
